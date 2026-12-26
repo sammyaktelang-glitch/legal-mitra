@@ -1,0 +1,226 @@
+[
+  {
+    "id": "apply-free-legal-aid",
+    "icon": "⚖️",
+    "official_portal": "https://nalsa.gov.in/",
+    "helpline": "15100",
+    "translations": {
+      "en": {
+        "title": "How to Apply for Free Legal Aid",
+        "subtitle": "Get a government-paid lawyer through NALSA / DLSA",
+        "who_can_use": "Women, children, SC/ST citizens, disabled persons, workers, custody detainees, and low-income citizens.",
+        "documents_needed": [
+          "Aadhaar Card or any Government ID",
+          "Income proof / Ration Card / BPL card (not needed for women, children, SC/ST)",
+          "Copies of case papers, notice, or complaint (if you already have them)"
+        ],
+        "steps": [
+          "Call 15100 (toll-free) or go to the Legal Aid 'Front Office' inside your District Court.",
+          "Tell the staff your problem verbally—a Para-Legal Volunteer (PLV) will help fill the simple form for you.",
+          "Submit your ID and eligibility document (no fee is charged).",
+          "Receive your application number and the assigned free panel lawyer's contact details."
+        ]
+      },
+      "hi": {
+        "title": "मुफ्त कानूनी सहायता के लिए आवेदन कैसे करें",
+        "subtitle": "NALSA / DLSA के माध्यम से बिना पैसे वकील प्राप्त करें",
+        "who_can_use": "महिलाएं, बच्चे, अनुसूचित जाति/जनजाति, दिव्यांग व्यक्ति, श्रमिक, हिरासत में व्यक्ति और कम आय वाले परिवार।",
+        "documents_needed": [
+          "आधार कार्ड या कोई सरकारी पहचान पत्र",
+          "आय प्रमाण पत्र / राशन कार्ड / BPL कार्ड (महिलाओं, बच्चों व SC/ST के लिए जरूरी नहीं)",
+          "यदि कोई केस या नोटिस मिला है तो उसकी कॉपी"
+        ],
+        "steps": [
+          "15100 पर कॉल करें या अपने जिला न्यायालय के 'लीगल एड फ्रंट ऑफिस' में जाएं।",
+          "वहां मौजूद वॉलंटियर (PLV) को अपनी समस्या बोलकर बताएं—वे आपका फॉर्म भरने में मदद करेंगे।",
+          "अपना पहचान पत्र और कागजात जमा करें (कोई फीस नहीं लगती)।",
+          "आपको आवेदन नंबर और मुफ्त वकील का नाम व फोन नंबर मिल जाएगा।"
+        ]
+      },
+      "mr": {
+        "title": "मोफत कायदेशीर मदतीसाठी अर्ज कसा करावा",
+        "subtitle": "NALSA / DLSA मार्फत विनामूल्य सरकारी वकील मिळवा",
+        "who_can_use": "महिला, मुले, अनुसूचित जाती/जमातीतील नागरिक, दिव्यांग व्यक्ती, कामगार आणि कमी उत्पन्न असलेले नागरिक.",
+        "documents_needed": [
+          "आधार कार्ड किंवा कोणतेही सरकारी ओळखपत्र",
+          "उत्पन्नाचा दाखला / रेशन कार्ड / BPL कार्ड (महिला, मुले व SC/ST साठी गरज नाही)",
+          "जर कोर्टाची नोटीस किंवा तक्रारीची प्रत असेल तर ती सोबत ठेवा"
+        ],
+        "steps": [
+          "१५१०० (15100) वर कॉल करा किंवा तुमच्या जिल्हा न्यायालयातील 'कायदेशीर मदत फ्रंट ऑफिस' मध्ये जा.",
+          "तिथल्या स्वयंसेवकाला (PLV) तुमची अडचण तोंडी सांगा—ते तुमचा अर्ज भरून देतील.",
+          "ओळखपत्र व कागदपत्रे जमा करा (कोणतीही फी लागत नाही).",
+          "तुम्हाला अर्जाचा क्रमांक आणि मोफत नेमलेल्या वकिलांचा संपर्क क्रमांक मिळेल."
+        ]
+      }
+    }
+  },
+  {
+    "id": "file-police-complaint",
+    "icon": "📝",
+    "official_portal": "https://www.mha.gov.in/",
+    "helpline": "112",
+    "translations": {
+      "en": {
+        "title": "How to File a Police Complaint or FIR",
+        "subtitle": "Step-by-step guide if a crime or threat happens",
+        "who_can_use": "Any victim, witness, or family member reporting a crime.",
+        "documents_needed": [
+          "Your ID proof (if available, though not mandatory in emergencies)",
+          "Date, time, place, and simple details of what happened",
+          "Any photo, medical slip, bill, or phone message proof"
+        ],
+        "steps": [
+          "If you are in danger right now, dial 112 immediately.",
+          "Go to the nearest police station (any station can register a Zero FIR).",
+          "Speak clearly and tell the officer what happened; if you cannot write, they must write it down and read it back to you.",
+          "Check the details, sign or put your thumb impression, and collect your FREE stamped copy of the FIR."
+        ]
+      },
+      "hi": {
+        "title": "पुलिस शिकायत या FIR कैसे दर्ज करें",
+        "subtitle": "अपराध या खतरे की स्थिति में आसान कदम",
+        "who_can_use": "कोई भी पीड़ित व्यक्ति, गवाह या परिवार का सदस्य।",
+        "documents_needed": [
+          "पहचान पत्र (यदि उपलब्ध हो; आपात स्थिति में अनिवार्य नहीं)",
+          "घटना की तारीख, समय, जगह और पूरी जानकारी",
+          "कोई फोटो, मेडिकल पर्ची, बिल या फोन सबूत"
+        ],
+        "steps": [
+          "अगर तुरंत खतरा है, तो अभी 112 पर कॉल करें।",
+          "नजदीकी किसी भी पुलिस थाने जाएं (कोई भी थाना Zero FIR लिख सकता है)।",
+          "अधिकारी को पूरी घटना बताएं; लिखना न आने पर वे खुद लिखकर आपको पढ़कर सुनाएंगे।",
+          "सब सही होने पर हस्ताक्षर या अंगूठा लगाएं और FIR की मुफ्त मुहर लगी कॉपी जरूर लें।"
+        ]
+      },
+      "mr": {
+        "title": "पोलिस तक्रार किंवा FIR कशी दाखल करावी",
+        "subtitle": "गुन्हा किंवा धोका घडल्यास सोपी कार्यपद्धती",
+        "who_can_use": "कोणताही पीडित नागरिक, साक्षीदार किंवा कुटुंबातील व्यक्ती.",
+        "documents_needed": [
+          "ओळखपत्र (उपलब्ध असल्यास; आपत्कालीन स्थितीत बंधनकारक नाही)",
+          "घटनेची तारीख, वेळ, ठिकाण आणि नेमका तपशील",
+          "फोटो, वैद्यकीय कागदपत्र, बिल किंवा मेसेजचा पुरावा"
+        ],
+        "steps": [
+          "तात्काळ धोक्याच्या वेळी ११२ (112) वर कॉल करा.",
+          "जवळच्या कोणत्याही पोलिस ठाण्यात जा (कोणतेही ठाणे झिरो FIR नोंदवू शकते).",
+          "अधिकाऱ्याला घडलेली घटना सांगा; लिहिता येत नसल्यास ते स्वतः लिहून तुम्हाला वाचून दाखवतील.",
+          "तपशील तपासून सही किंवा अंगठा द्या आणि FIR ची मोफत शिक्क्याची प्रत घ्या."
+        ]
+      }
+    }
+  },
+  {
+    "id": "file-consumer-complaint",
+    "icon": "🛒",
+    "official_portal": "https://consumerhelpline.gov.in/",
+    "helpline": "1915",
+    "translations": {
+      "en": {
+        "title": "How to File a Consumer Complaint",
+        "subtitle": "Get your money back for defective goods or unfair charges",
+        "who_can_use": "Any buyer who paid for goods or services (online or in a shop).",
+        "documents_needed": [
+          "Purchase bill, invoice, or UPI/bank payment screenshot",
+          "Photo or video of the defective product / wrong bill",
+          "Copy of message or email sent to the seller"
+        ],
+        "steps": [
+          "Keep your bill or UPI receipt safe and message the seller asking for repair, replacement, or refund.",
+          "If they do not help, call the National Consumer Helpline at 1915 (toll-free) or send a message on WhatsApp to +91 8800001915.",
+          "Note down your complaint docket number.",
+          "If still unsolved, file a case at your District Consumer Commission or online at e-Jagriti / e-Daakhil."
+        ]
+      },
+      "hi": {
+        "title": "उपभोक्ता शिकायत (Consumer Complaint) कैसे करें",
+        "subtitle": "खराब सामान या गलत वसूली पर पैसे वापस पाने का तरीका",
+        "who_can_use": "कोई भी ग्राहक जिसने दुकान या ऑनलाइन सामान/सेवा के पैसे दिए हैं।",
+        "documents_needed": [
+          "खरीद का बिल, रसीद या UPI पेमेंट का स्क्रीनशॉट",
+          "खराब सामान या गलत बिल की फोटो",
+          "दुकानदार/कंपनी से की गई शिकायत का मैसेज"
+        ],
+        "steps": [
+          "अपना बिल या UPI रसीद संभाल कर रखें और दुकानदार से सुधार या रिफंड मांगें।",
+          "मदद न मिलने पर राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 पर कॉल करें या 8800001915 पर व्हाट्सऐप करें।",
+          "अपनी शिकायत का नंबर (Docket Number) लिखकर रख लें।",
+          "समस्या न सुलझने पर जिला उपभोक्ता आयोग या e-Jagriti / e-Daakhil पर केस दर्ज करें।"
+        ]
+      },
+      "mr": {
+        "title": "ग्राहक तक्रार (Consumer Complaint) कशी करावी",
+        "subtitle": "खराब वस्तू किंवा जादा दरासाठी पैसे परत मिळवण्याची पद्धत",
+        "who_can_use": "दुकान किंवा ऑनलाइन पैसे देऊन वस्तू/सेवा घेतलेला प्रत्येक ग्राहक.",
+        "documents_needed": [
+          "खरेदीचे बिल, पावती किंवा UPI पेमेंटचा स्क्रीनशॉट",
+          "खराब वस्तूचा किंवा चुकीच्या बिलाचा फोटो",
+          "विक्रेत्याशी केलेल्या संभाषणाचा किंवा तक्रारीचा पुरावा"
+        ],
+        "steps": [
+          "तुमचे बिल किंवा UPI पावती जपून ठेवा आणि विक्रेत्याकडे दुरुस्ती किंवा परताव्याची मागणी करा.",
+          "प्रतिसाद न मिळाल्यास १९१५ (1915) वर कॉल करा किंवा ८८००००१९१५ वर व्हॉट्सॲप मेसेज करा.",
+          "मिळालेला तक्रार क्रमांक (Docket Number) लिहून ठेवा.",
+          "तरीही प्रश्न न सुटल्यास जिल्हा ग्राहक आयोगात किंवा e-Jagriti / e-Daakhil पोर्टलवर तक्रार करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "file-rti-application",
+    "icon": "📄",
+    "official_portal": "https://rtionline.gov.in/",
+    "helpline": "15100",
+    "translations": {
+      "en": {
+        "title": "How to File an RTI Application",
+        "subtitle": "Ask any government office for official status or records",
+        "who_can_use": "Any Indian citizen.",
+        "documents_needed": [
+          "Plain sheet of paper (or online form on rtionline.gov.in)",
+          "Rs. 10 fee (Postal Order / Court Fee Stamp) — FREE if you have a BPL card",
+          "Copy of BPL card (only if claiming free filing)"
+        ],
+        "steps": [
+          "Write the name of the government office and address your letter to the 'Public Information Officer (PIO)'.",
+          "Write 3 to 5 clear, numbered questions about the record or application status you want.",
+          "Include your name and postal address, and attach the Rs. 10 fee (or BPL card copy).",
+          "Submit by Registered Post, in person (take a stamped receipt), or online at rtionline.gov.in. You should get a reply within 30 days."
+        ]
+      },
+      "hi": {
+        "title": "RTI (सूचना का अधिकार) आवेदन कैसे करें",
+        "subtitle": "किसी भी सरकारी कार्यालय से रिकॉर्ड या काम की जानकारी मांगें",
+        "who_can_use": "भारत का कोई भी नागरिक।",
+        "documents_needed": [
+          "सादा कागज (या rtionline.gov.in पर ऑनलाइन फॉर्म)",
+          "₹10 शुल्क (पोस्टल ऑर्डर / कोर्ट फीस स्टाम्प) — BPL कार्ड धारकों के लिए मुफ्त",
+          "BPL कार्ड की कॉपी (केवल मुफ्त आवेदन के लिए)"
+        ],
+        "steps": [
+          "उस सरकारी विभाग के 'जन सूचना अधिकारी (PIO)' के नाम पत्र लिखें।",
+          "अपने काम या जानकारी से जुड़े 3 से 5 साफ सवाल नंबर डालकर लिखें।",
+          "अपना नाम व पता लिखें और ₹10 का शुल्क (या BPL कार्ड कॉपी) लगाएं।",
+          "रजिस्टर्ड डाक से भेजें, दफ्तर में रसीद लेकर जमा करें या rtionline.gov.in पर भरें। 30 दिन में जवाब मिलना चाहिए।"
+        ]
+      },
+      "mr": {
+        "title": "RTI (माहितीचा अधिकार) अर्ज कसा करावा",
+        "subtitle": "कोणत्याही सरकारी कार्यालयाकडून अधिकृत माहिती मागवा",
+        "who_can_use": "भारतातील कोणताही नागरिक.",
+        "documents_needed": [
+          "साधा कागद (किंवा rtionline.gov.in वर ऑनलाइन अर्ज)",
+          "₹१० शुल्क (पोस्टल ऑर्डर / कोर्ट फी तिकीट) — BPL कार्डधारकांसाठी मोफत",
+          "BPL कार्डची प्रत (केवळ मोफत अर्जासाठी)"
+        ],
+        "steps": [
+          "संबंधित सरकारी कार्यालयाच्या 'जन माहिती अधिकारी (PIO)' यांच्या नावे पत्र लिहा.",
+          "तुम्हाला हव्या असलेल्या माहितीबद्दल ३ ते ५ स्पष्ट प्रश्न क्रमांक टाकून लिहा.",
+          "तुमचे नाव व पत्ता लिहा आणि ₹१० शुल्क (किंवा BPL कार्डची प्रत) जोडा.",
+          "रजिस्टर पोस्टाने पाठवा, कार्यालयात पोचपावती घेऊन जमा करा किंवा rtionline.gov.in वर भरा. ३० दिवसांत उत्तर मिळणे आवश्यक आहे."
+        ]
+      }
+    }
+  }
+]

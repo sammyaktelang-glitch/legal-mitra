@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "aadhaar-act",
+    "letter": "A",
+    "name": "Aadhaar Act, 2016",
+    "year": "2016",
+    "category": "Identity & Digital Rights",
+    "helpline": "1947",
+    "official_url": "https://uidai.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Aadhaar (Identity & Benefits) Act, 2016",
+        "simple_meaning": "Rules for Aadhaar cards, free welfare subsidy delivery, and protecting your biometric data.",
+        "key_rights": [
+          "You cannot be denied essential rations or welfare solely due to a fingerprint mismatch—alternative verification must be offered.",
+          "Masked Aadhaar hides your first 8 digits for safer KYC sharing."
+        ]
+      },
+      "hi": {
+        "title": "आधार (पहचान एवं लाभ वितरण) अधिनियम, 2016",
+        "simple_meaning": "आधार कार्ड के उपयोग, सरकारी सब्सिडी और बायोमेट्रिक डेटा की सुरक्षा के नियम।",
+        "key_rights": [
+          "केवल फिंगरप्रिंट न मिलने पर किसी को राशन या सरकारी लाभ से वंचित नहीं किया जा सकता।",
+          "सुरक्षित पहचान के लिए आप मास्क्ड आधार का उपयोग कर सकते हैं।"
+        ]
+      },
+      "mr": {
+        "title": "आधार (ओळख व लाभ वितरण) कायदा, २०१६",
+        "simple_meaning": "आधार कार्डचा वापर, सरकारी अनुदान आणि तुमच्या वैयक्तिक माहितीच्या सुरक्षिततेचे नियम.",
+        "key_rights": [
+          "केवळ बोटांचे ठसे न जुळल्यास रेशन किंवा सरकारी लाभ नाकारता येत नाही.",
+          "सुरक्षिततेसाठी तुम्ही मास्क केलेले आधार कार्ड वापरू शकता."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bnss-2023",
+    "letter": "B",
+    "name": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+    "year": "2023",
+    "category": "Police & Court Procedure",
+    "helpline": "112",
+    "official_url": "https://www.mha.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+        "simple_meaning": "India's criminal procedure law explaining FIR, Zero FIR, e-FIR, arrest rights, and bail.",
+        "key_rights": [
+          "Police at any station must record a Zero FIR even if the incident happened elsewhere.",
+          "You have the right to a free copy of the FIR and to inform a family member upon arrest."
+        ]
+      },
+      "hi": {
+        "title": "भारतीय नागरिक सुरक्षा संहिता (BNSS), 2023",
+        "simple_meaning": "FIR, जीरो FIR, गिरफ्तारी के नियम, जांच और जमानत की प्रक्रिया बताने वाला मुख्य कानून।",
+        "key_rights": [
+          "घटना कहीं भी हुई हो, कोई भी पुलिस थाना Zero FIR दर्ज करने से मना नहीं कर सकता।",
+          "FIR की मुफ्त कॉपी पाना और गिरफ्तारी पर परिवार को सूचित करना आपका अधिकार है।"
+        ]
+      },
+      "mr": {
+        "title": "भारतीय नागरिक सुरक्षा संहिता (BNSS), २०२३",
+        "simple_meaning": "FIR, झिरो FIR, अटक, तपास आणि जामीन यांची कार्यपद्धती सांगणारा मुख्य कायदा.",
+        "key_rights": [
+          "घटना कुठेही घडली तरी कोणतेही पोलिस ठाणे झिरो FIR नोंदवण्यास बांधील आहे.",
+          "FIR ची मोफत प्रत मिळवणे आणि अटकेची माहिती कुटुंबाला देणे हा तुमचा हक्क आहे."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bns-2023",
+    "letter": "B",
+    "name": "Bharatiya Nyaya Sanhita (BNS), 2023",
+    "year": "2023",
+    "category": "Criminal Law",
+    "helpline": "112",
+    "official_url": "https://www.mha.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Bharatiya Nyaya Sanhita (BNS), 2023",
+        "simple_meaning": "India's main criminal law defining offences like theft, cheating, assault, and their punishments (replaced IPC).",
+        "key_rights": [
+          "Covers physical safety, property protection, fraud, snatching, and crimes against women and children.",
+          "Includes community service options for minor first-time offences."
+        ]
+      },
+      "hi": {
+        "title": "भारतीय न्याय संहिता (BNS), 2023",
+        "simple_meaning": "चोरी, धोखाधड़ी, मारपीट और अन्य अपराधों की परिभाषा और सजा तय करने वाला कानून (IPC की जगह)।",
+        "key_rights": [
+          "यह जान, माल, धोखाधड़ी, महिलाओं और बच्चों के खिलाफ अपराधों से सुरक्षा देता है।",
+          "छोटे अपराधों के लिए सामुदायिक सेवा का प्रावधान भी शामिल है।"
+        ]
+      },
+      "mr": {
+        "title": "भारतीय न्याय संहिता (BNS), २०२३",
+        "simple_meaning": "चोरी, फसवणूक, मारहाण आणि इतर गुन्हे व त्यांची शिक्षा ठरवणारा मुख्य फौजदारी कायदा.",
+        "key_rights": [
+          "नागरिकांचे संरक्षण, मालमत्ता सुरक्षा, फसवणूक आणि महिला-बालकांवरील गुन्ह्यांपासून संरक्षण देतो.",
+          "लहान गुन्ह्यांमध्ये समाजसेवेच्या शिक्षेची तरतूदही यात आहे."
+        ]
+      }
+    }
+  },
+  {
+    "id": "code-on-wages",
+    "letter": "C",
+    "name": "Code on Wages, 2019",
+    "year": "2019",
+    "category": "Workers & Employment",
+    "helpline": "15100",
+    "official_url": "https://labour.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Code on Wages, 2019 (Minimum & Timely Wages)",
+        "simple_meaning": "Guarantees minimum wages and timely payment without illegal deductions for workers in all sectors.",
+        "key_rights": [
+          "Equal pay for equal work regardless of gender.",
+          "Employers must pay earned wages on time and cannot cut pay unfairly."
+        ]
+      },
+      "hi": {
+        "title": "वेतन संहिता (Code on Wages), 2019",
+        "simple_meaning": "सभी क्षेत्रों के मजदूरों और कर्मचारियों को न्यूनतम वेतन और समय पर पूरा भुगतान दिलाने वाला कानून।",
+        "key_rights": [
+          "समान काम के लिए महिला और पुरुष को बराबर वेतन का अधिकार।",
+          "मालिक बिना कानूनी कारण के वेतन नहीं काट सकता या रोक नहीं सकता।"
+        ]
+      },
+      "mr": {
+        "title": "वेतन संहिता (Code on Wages), २०१९",
+        "simple_meaning": "सर्व क्षेत्रांतील कामगारांना किमान वेतन आणि वेळेत पूर्ण पगार मिळवून देणारा कायदा.",
+        "key_rights": [
+          "समान कामासाठी स्त्री व पुरुषांना समान वेतन मिळण्याचा हक्क.",
+          "मालक बेकायदेशीरपणे पगार कपात करू शकत नाही किंवा अडवून ठेवू शकत नाही."
+        ]
+      }
+    }
+  },
+  {
+    "id": "consumer-protection-act",
+    "letter": "C",
+    "name": "Consumer Protection Act, 2019",
+    "year": "2019",
+    "category": "Consumer Rights",
+    "helpline": "1915",
+    "official_url": "https://consumerhelpline.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Consumer Protection Act, 2019",
+        "simple_meaning": "Protects buyers against defective goods, overcharging above MRP, misleading ads, and poor services.",
+        "key_rights": [
+          "Right to refund, replacement, or compensation for faulty products or services.",
+          "File complaints online from home via e-Daakhil / e-Jagriti or call 1915."
+        ]
+      },
+      "hi": {
+        "title": "उपभोक्ता संरक्षण अधिनियम, 2019",
+        "simple_meaning": "खराब सामान, MRP से ज्यादा कीमत, झूठे विज्ञापन और खराब सेवा से ग्राहकों की रक्षा करने वाला कानून।",
+        "key_rights": [
+          "खराब सामान या सेवा पर पैसे वापस (रिफंड), बदलाव या मुआवजा पाने का हक।",
+          "1915 पर कॉल करें या e-Daakhil / e-Jagriti पर घर बैठे शिकायत दर्ज करें।"
+        ]
+      },
+      "mr": {
+        "title": "ग्राहक संरक्षण कायदा, २०१९",
+        "simple_meaning": "खराब वस्तू, MRP पेक्षा जादा दर, फसव्या जाहिराती आणि निकृष्ट सेवेपासून ग्राहकांचे रक्षण करणारा कायदा.",
+        "key_rights": [
+          "दोषपूर्ण वस्तू किंवा सेवेसाठी पैसे परत, बदली किंवा नुकसानभरपाई मिळण्याचा हक्क.",
+          "१९१५ वर कॉल करा किंवा e-Daakhil / e-Jagriti पोर्टलवरून ऑनलाइन तक्रार करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "disaster-management-act",
+    "letter": "D",
+    "name": "Disaster Management Act, 2005",
+    "year": "2005",
+    "category": "Emergency & Relief",
+    "helpline": "112",
+    "official_url": "https://ndma.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Disaster Management Act, 2005",
+        "simple_meaning": "Provides structured rescue, shelter, food, and government relief during floods, earthquakes, and disasters.",
+        "key_rights": [
+          "Disaster-affected citizens qualify for free legal aid under NALSA.",
+          "Covers fair relief distribution without discrimination."
+        ]
+      },
+      "hi": {
+        "title": "आपदा प्रबंधन अधिनियम, 2005",
+        "simple_meaning": "बाढ़, भूकंप या बड़ी आपदाओं के समय बचाव, आश्रय और सरकारी राहत दिलाने वाला कानून।",
+        "key_rights": [
+          "आपदा से प्रभावित नागरिक NALSA से मुफ्त कानूनी सहायता के पात्र होते हैं।",
+          "बिना भेदभाव राहत सामग्री और सहायता पाने का अधिकार।"
+        ]
+      },
+      "mr": {
+        "title": "आपत्ती व्यवस्थापन कायदा, २००५",
+        "simple_meaning": "पूर, भूकंप किंवा नैसर्गिक आपत्तीच्या काळात मदत, निवारा आणि सरकारी सहाय्य देणारा कायदा.",
+        "key_rights": [
+          "आपत्तीग्रस्तांना NALSA कडून मोफत कायदेशीर मदत मिळते.",
+          "कोणत्याही भेदभावाशिवाय सरकारी मदत मिळण्याचा हक्क."
+        ]
+      }
+    }
+  },
+  {
+    "id": "dowry-prohibition-act",
+    "letter": "D",
+    "name": "Dowry Prohibition Act, 1961",
+    "year": "1961",
+    "category": "Women & Family Protection",
+    "helpline": "181",
+    "official_url": "https://wcd.nic.in/",
+    "translations": {
+      "en": {
+        "title": "Dowry Prohibition Act, 1961",
+        "simple_meaning": "Makes asking for, giving, or taking dowry in marriage a punishable crime.",
+        "key_rights": [
+          "Demanding money, gold, or property before or after marriage is illegal.",
+          "Women facing dowry harassment get free legal aid and protection via helpline 181."
+        ]
+      },
+      "hi": {
+        "title": "दहेज प्रतिषेध अधिनियम, 1961",
+        "simple_meaning": "शादी में दहेज मांगना, देना या लेना कानूनी अपराध घोषित करने वाला कानून।",
+        "key_rights": [
+          "शादी से पहले या बाद में पैसे, गहने या संपत्ति की मांग करना गैर-कानूनी है।",
+          "उत्पीड़न होने पर महिलाएं 181 पर कॉल कर सकती हैं और मुफ्त वकील पा सकती हैं।"
+        ]
+      },
+      "mr": {
+        "title": "हुंडा प्रतिबंधक कायदा, १९६१",
+        "simple_meaning": "लग्नात हुंडा मागणे, देणे किंवा घेणे हा दंडनीय गुन्हा ठरवणारा कायदा.",
+        "key_rights": [
+          "लग्नापूर्वी किंवा नंतर पैसे, सोने किंवा मालमत्तेची मागणी करणे बेकायदेशीर आहे.",
+          "छळ झाल्यास महिला १८१ वर कॉल करून मोफत कायदेशीर मदत घेऊ शकतात."
+        ]
+      }
+    }
+  },
+  {
+    "id": "epf-act",
+    "letter": "E",
+    "name": "Employees' Provident Funds Act, 1952",
+    "year": "1952",
+    "category": "Workers & Employment",
+    "helpline": "1800-118-005",
+    "official_url": "https://www.epfindia.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Employees' Provident Funds (EPF) Act, 1952",
+        "simple_meaning": "Ensures retirement savings (PF), pension, and insurance benefits for eligible salaried workers.",
+        "key_rights": [
+          "Both employee and employer contribute monthly into your UAN PF account.",
+          "You can check balance or withdraw PF online via UMANG or EPFO portal."
+        ]
+      },
+      "hi": {
+        "title": "कर्मचारी भविष्य निधि (EPF) अधिनियम, 1952",
+        "simple_meaning": "नौकरीपेशा कर्मचारियों के लिए रिटायरमेंट बचत (PF), पेंशन और बीमा सुरक्षा का कानून।",
+        "key_rights": [
+          "कर्मचारी और कंपनी दोनों हर महीने आपके UAN खाते में पैसा जमा करते हैं।",
+          "आप UMANG ऐप या EPFO पोर्टल से अपना PF देख और निकाल सकते हैं।"
+        ]
+      },
+      "mr": {
+        "title": "कर्मचारी भविष्य निर्वाह निधी (EPF) कायदा, १९५२",
+        "simple_meaning": "नोकरी करणाऱ्या कामगारांसाठी निवृत्ती बचत (PF), पेन्शन आणि विम्याची तरतूद करणारा कायदा.",
+        "key_rights": [
+          "कर्मचारी आणि कंपनी दोघेही दरमहा तुमच्या UAN खात्यात रक्कम जमा करतात.",
+          "तुम्ही UMANG ॲप किंवा EPFO पोर्टलवरून PF तपासू व काढू शकता."
+        ]
+      }
+    }
+  },
+  {
+    "id": "environment-protection-act",
+    "letter": "E",
+    "name": "Environment (Protection) Act, 1986",
+    "year": "1986",
+    "category": "Environment & Public Health",
+    "helpline": "15100",
+    "official_url": "https://moef.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Environment (Protection) Act, 1986",
+        "simple_meaning": "Protects air, water, and land from harmful factory waste, noise, and toxic pollution.",
+        "key_rights": [
+          "Citizens can report illegal dumping, toxic smoke, or water pollution to State Pollution Control Boards.",
+          "Supports your constitutional right to clean air and water."
+        ]
+      },
+      "hi": {
+        "title": "पर्यावरण (संरक्षण) अधिनियम, 1986",
+        "simple_meaning": "हवा, पानी और जमीन को कारखानों के जहरीले कचरे और प्रदूषण से बचाने वाला कानून।",
+        "key_rights": [
+          "नागरिक प्रदूषण नियंत्रण बोर्ड में जहरीले धुएं, कचरे या पानी के प्रदूषण की शिकायत कर सकते हैं।",
+          "स्वच्छ हवा और पानी पाना हर नागरिक का अधिकार है।"
+        ]
+      },
+      "mr": {
+        "title": "पर्यावरण (संरक्षण) कायदा, १९८६",
+        "simple_meaning": "हवा, पाणी आणि जमीन यांचे कारखान्यांमधील प्रदूषण व कचऱ्यापासून रक्षण करणारा कायदा.",
+        "key_rights": [
+          "नागरिक प्रदूषण नियंत्रण मंडळाकडे विषारी धूर, कचरा किंवा जलप्रदूषणाची तक्रार करू शकतात.",
+          "स्वच्छ हवा आणि पाणी मिळणे हा नागरिकांचा हक्क आहे."
+        ]
+      }
+    }
+  },
+  {
+    "id": "food-safety-act",
+    "letter": "F",
+    "name": "Food Safety and Standards Act, 2006",
+    "year": "2006",
+    "category": "Consumer Rights",
+    "helpline": "1800-11-2100",
+    "official_url": "https://foscos.fssai.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Food Safety and Standards Act, 2006 (FSSAI)",
+        "simple_meaning": "Makes selling adulterated, expired, or unsafe food and drinks a punishable offence.",
+        "key_rights": [
+          "Packaged foods must show clear ingredients, expiry date, and FSSAI licence number.",
+          "Report stale or adulterated food to FSSAI Food Safety Connect or helpline 1915."
+        ]
+      },
+      "hi": {
+        "title": "खाद्य सुरक्षा एवं मानक अधिनियम, 2006 (FSSAI)",
+        "simple_meaning": "मिलावटी, एक्सपायरी या असुरक्षित खाने-पीने की चीजें बेचने से रोकने वाला कानून।",
+        "key_rights": [
+          "पैकेट वाले खाने पर सामग्री, एक्सपायरी तारीख और FSSAI नंबर लिखा होना जरूरी है।",
+          "मिलावट की शिकायत FSSAI या उपभोक्ता हेल्पलाइन 1915 पर कर सकते हैं।"
+        ]
+      },
+      "mr": {
+        "title": "अन्न सुरक्षा व मानके कायदा, २००६ (FSSAI)",
+        "simple_meaning": "भेसळयुक्त, मुदत संपलेले किंवा असुरक्षित अन्नपदार्थ विकण्यावर बंदी घालणारा कायदा.",
+        "key_rights": [
+          "पॅकबंद अन्नावर घटक, एक्सपायरी तारीख आणि FSSAI क्रमांक असणे बंधनकारक आहे.",
+          "भेसळीची तक्रार FSSAI किंवा ग्राहक हेल्पलाइन १९१५ वर करता येते."
+        ]
+      }
+    }
+  },
+  {
+    "id": "hindu-succession-act",
+    "letter": "H",
+    "name": "Hindu Succession Act, 1956 (2005 Amendment)",
+    "year": "1956",
+    "category": "Property & Family Rights",
+    "helpline": "15100",
+    "official_url": "https://legislative.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Hindu Succession Act (Equal Inheritance Rights)",
+        "simple_meaning": "Gives daughters equal birthright as sons in ancestral family property (covers Hindus, Buddhists, Jains, Sikhs).",
+        "key_rights": [
+          "Daughters have equal share in ancestral property regardless of whether they are married.",
+          "Widows and mothers also have protected legal inheritance shares."
+        ]
+      },
+      "hi": {
+        "title": "हिंदू उत्तराधिकार अधिनियम (पैतृक संपत्ति में बराबर हक)",
+        "simple_meaning": "परिवार की पैतृक संपत्ति में बेटियों को बेटों के बराबर जन्मसिद्ध अधिकार देने वाला कानून।",
+        "key_rights": [
+          "शादीशुदा होने के बावजूद बेटी को पैतृक संपत्ति में बेटे के बराबर हिस्सा मिलता है।",
+          "विधवा पत्नी और माता को भी संपत्ति में कानूनी अधिकार मिलता है।"
+        ]
+      },
+      "mr": {
+        "title": "हिंदू वारसा हक्क कायदा (मालमत्तेत समान हक्क)",
+        "simple_meaning": "वडिलोपार्जित मालमत्तेत मुलींना मुलांइतकाच जन्मतः समान वाटा देणारा कायदा.",
+        "key_rights": [
+          "लग्न झाले असले तरी मुलीला वडिलोपार्जित मालमत्तेत मुलाबरोबर समान हिस्सा मिळतो.",
+          "विधवा पत्नी व आईचाही मालमत्तेवर कायदेशीर हक्क असतो."
+        ]
+      }
+    }
+  },
+  {
+    "id": "it-act-2000",
+    "letter": "I",
+    "name": "Information Technology (IT) Act, 2000",
+    "year": "2000",
+    "category": "Cyber & Online Safety",
+    "helpline": "1930",
+    "official_url": "https://cybercrime.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Information Technology (IT) Act, 2000",
+        "simple_meaning": "Governs cybercrime, UPI/OTP hacking, identity theft, and privacy violations online.",
+        "key_rights": [
+          "Call 1930 immediately if money is stolen online so banks can freeze the fraudster's account.",
+          "Publishing private photos without consent or impersonating someone online is a serious crime."
+        ]
+      },
+      "hi": {
+        "title": "सूचना प्रौद्योगिकी (IT) अधिनियम, 2000",
+        "simple_meaning": "ऑनलाइन ठगी, UPI/OTP हैकिंग, फर्जी प्रोफाइल और साइबर अपराध से सुरक्षा देने वाला कानून।",
+        "key_rights": [
+          "ऑनलाइन पैसे कटने पर तुरंत 1930 पर कॉल करें ताकि ठग का खाता फ्रीज हो सके।",
+          "बिना अनुमति किसी की निजी फोटो डालना या नकली अकाउंट बनाना गंभीर अपराध है।"
+        ]
+      },
+      "mr": {
+        "title": "माहिती तंत्रज्ञान (IT) कायदा, २०००",
+        "simple_meaning": "ऑनलाईन फसवणूक, UPI/OTP चोरी, बनावट प्रोफाइल आणि सायबर गुन्ह्यांपासून संरक्षण देणारा कायदा.",
+        "key_rights": [
+          "ऑनलाईन पैसे गेल्यास ताबडतोब १९३० वर कॉल करा जेणेकरून खात्यातील रक्कम गोठवता येईल.",
+          "परवानगीशिवाय खाजगी फोटो पसरवणे किंवा तोतयागिरी करणे हा गंभीर गुन्हा आहे."
+        ]
+      }
+    }
+  },
+  {
+    "id": "juvenile-justice-act",
+    "letter": "J",
+    "name": "Juvenile Justice (Care and Protection of Children) Act, 2015",
+    "year": "2015",
+    "category": "Child Protection",
+    "helpline": "1098",
+    "official_url": "https://wcd.nic.in/",
+    "translations": {
+      "en": {
+        "title": "Juvenile Justice (Child Care & Protection) Act, 2015",
+        "simple_meaning": "Protects orphaned, abandoned, or abused children under 18 and ensures child-friendly justice.",
+        "key_rights": [
+          "Call Childline 1098 (24x7 toll-free) for any child in distress, child labour, or neglect.",
+          "Every child under 18 is entitled to free legal aid."
+        ]
+      },
+      "hi": {
+        "title": "किशोर न्याय (बाल देखभाल एवं संरक्षण) अधिनियम, 2015",
+        "simple_meaning": "18 वर्ष से कम उम्र के असहाय, पीड़ित या अनाथ बच्चों की सुरक्षा और देखभाल का कानून।",
+        "key_rights": [
+          "मुसीबत में फंसे किसी भी बच्चे या बाल मजदूरी की सूचना देने के लिए 1098 (चाइल्डलाइन) पर कॉल करें।",
+          "हर बच्चे को मुफ्त कानूनी सहायता पाने का अधिकार है।"
+        ]
+      },
+      "mr": {
+        "title": "बाल न्याय (काळजी व संरक्षण) कायदा, २०१५",
+        "simple_meaning": "१८ वर्षांखालील अनाथ, संकटात सापडलेल्या किंवा शोषित बालकांचे संरक्षण करणारा कायदा.",
+        "key_rights": [
+          "संकटातील मुलांसाठी किंवा बालकामगारीची माहिती देण्यासाठी १०९८ (चाइल्डलाइन) वर कॉल करा.",
+          "प्रत्येक बालकाला मोफत कायदेशीर मदतीचा हक्क आहे."
+        ]
+      }
+    }
+  },
+  {
+    "id": "legal-services-authorities-act",
+    "letter": "L",
+    "name": "Legal Services Authorities Act, 1987",
+    "year": "1987",
+    "category": "Access to Justice",
+    "helpline": "15100",
+    "official_url": "https://nalsa.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Legal Services Authorities Act, 1987 (Free Legal Aid & Lok Adalat)",
+        "simple_meaning": "Creates NALSA, State (SLSA), and District (DLSA) desks to give free lawyers and organize Lok Adalats.",
+        "key_rights": [
+          "Section 12 provides free lawyers and court fee help to women, children, SC/ST, disabled, workers, and low-income citizens.",
+          "Lok Adalat resolves disputes peacefully with zero court fee."
+        ]
+      },
+      "hi": {
+        "title": "विधिक सेवा प्राधिकरण अधिनियम, 1987 (मुफ्त कानूनी मदद)",
+        "simple_meaning": "NALSA, राज्य और जिला स्तर पर मुफ्त वकील देने और लोक अदालत लगाने वाला कानून।",
+        "key_rights": [
+          "धारा 12 के तहत महिलाएं, बच्चे, SC/ST, दिव्यांग, श्रमिक और कम आय वाले लोग मुफ्त वकील पा सकते हैं।",
+          "लोक अदालत में बिना कोर्ट फीस के समझौता होता है।"
+        ]
+      },
+      "mr": {
+        "title": "विधी सेवा प्राधिकरण कायदा, १९८७ (मोफत कायदेशीर मदत)",
+        "simple_meaning": "NALSA व जिल्हा विधी सेवा प्राधिकरणाद्वारे मोफत वकील आणि लोकअदालत देणारा कायदा.",
+        "key_rights": [
+          "कलम १२ नुसार महिला, मुले, SC/ST, दिव्यांग, कामगार आणि अल्प उत्पन्न गटांना मोफत वकील मिळतो.",
+          "लोकअदालतीत कोणतीही कोर्ट फी न भरता तडजोड होते."
+        ]
+      }
+    }
+  },
+  {
+    "id": "senior-citizens-act",
+    "letter": "M",
+    "name": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "year": "2007",
+    "category": "Senior Citizens",
+    "helpline": "14567",
+    "official_url": "https://socialjustice.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Maintenance & Welfare of Parents and Senior Citizens Act, 2007",
+        "simple_meaning": "Allows parents and elders (60+) to claim monthly food, medicine, and care money from adult children.",
+        "key_rights": [
+          "Simple application to Sub-Divisional Maintenance Tribunal—no expensive lawyer needed.",
+          "Call Elder Line 14567 for guidance and abuse protection."
+        ]
+      },
+      "hi": {
+        "title": "माता-पिता एवं वरिष्ठ नागरिक भरण-पोषण अधिनियम, 2007",
+        "simple_meaning": "60+ उम्र के बुजुर्ग माता-पिता को अपने बच्चों से भोजन, दवाई और देखभाल का खर्च दिलाने वाला कानून।",
+        "key_rights": [
+          "बिना महंगे वकील के SDM अधिकरण में आसान आवेदन किया जा सकता है।",
+          "मदद के लिए एल्डर लाइन 14567 पर कॉल करें।"
+        ]
+      },
+      "mr": {
+        "title": "आई-वडील व ज्येष्ठ नागरिक निर्वाह कायदा, २००७",
+        "simple_meaning": "६० वर्षांवरील ज्येष्ठ नागरिकांना मुलांकडून मासिक अन्न, औषधे व देखभाल खर्च मिळवून देणारा कायदा.",
+        "key_rights": [
+          "महागड्या वकिलाशिवाय उपविभागीय अधिकाऱ्यांकडे (SDM) साधा अर्ज करता येतो.",
+          "मदतीसाठी एल्डर लाइन १४५६७ वर कॉल करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "maternity-benefit-act",
+    "letter": "M",
+    "name": "Maternity Benefit Act, 1961",
+    "year": "1961",
+    "category": "Workers & Women Rights",
+    "helpline": "181",
+    "official_url": "https://labour.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Maternity Benefit Act, 1961 (2017 Amendment)",
+        "simple_meaning": "Grants up to 26 weeks of paid maternity leave to eligible working women.",
+        "key_rights": [
+          "An employer cannot dismiss a woman just because she is on maternity leave.",
+          "Applies to factories, shops, and establishments with 10 or more employees."
+        ]
+      },
+      "hi": {
+        "title": "मातृत्व लाभ अधिनियम, 1961",
+        "simple_meaning": "कामकाजी महिलाओं को गर्भावस्था के दौरान 26 सप्ताह तक वेतन सहित छुट्टी देने वाला कानून।",
+        "key_rights": [
+          "मातृत्व अवकाश के कारण किसी महिला को नौकरी से नहीं निकाला जा सकता।",
+          "10 या अधिक कर्मचारियों वाले संस्थानों पर लागू होता है।"
+        ]
+      },
+      "mr": {
+        "title": "प्रसूती लाभ कायदा, १९६१",
+        "simple_meaning": "काम करणाऱ्या महिलांना प्रसूतीसाठी २६ आठवड्यांपर्यंत पगारी रजा देणारा कायदा.",
+        "key_rights": [
+          "प्रसूती रजेच्या कारणावरून महिलेला कामावरून काढता येत नाही.",
+          "१० किंवा त्यापेक्षा जास्त कर्मचारी असलेल्या आस्थापनांना लागू."
+        ]
+      }
+    }
+  },
+  {
+    "id": "motor-vehicles-act",
+    "letter": "M",
+    "name": "Motor Vehicles Act, 1988 (2019 Amendment)",
+    "year": "1988",
+    "category": "Road Safety & Compensation",
+    "helpline": "112",
+    "official_url": "https://morth.nic.in/",
+    "translations": {
+      "en": {
+        "title": "Motor Vehicles Act (Road Accidents & Compensation)",
+        "simple_meaning": "Covers traffic rules, mandatory vehicle insurance, Good Samaritan protection, and accident victim compensation.",
+        "key_rights": [
+          "Good Samaritans who help road accident victims cannot be harassed by police or hospitals.",
+          "Victims or families can claim compensation at the Motor Accident Claims Tribunal (MACT)."
+        ]
+      },
+      "hi": {
+        "title": "मोटर वाहन अधिनियम (सड़क दुर्घटना एवं मुआवजा)",
+        "simple_meaning": "ट्रैफिक नियम, वाहन बीमा, मददगार (Good Samaritan) सुरक्षा और दुर्घटना मुआवजा कानून।",
+        "key_rights": [
+          "सड़क दुर्घटना में घायल की मदद करने वाले नागरिक को पुलिस या अस्पताल परेशान नहीं कर सकते।",
+          "पीड़ित परिवार MACT अधिकरण में मुआवजे का दावा कर सकते हैं।"
+        ]
+      },
+      "mr": {
+        "title": "मोटार वाहन कायदा (रस्ते अपघात व नुकसानभरपाई)",
+        "simple_meaning": "वाहतूक नियम, वाहन विमा, मदत करणाऱ्यांचे संरक्षण आणि अपघात नुकसानभरपाई कायदा.",
+        "key_rights": [
+          "अपघातग्रस्तांना मदत करणाऱ्या नागरिकाला पोलिस किंवा रुग्णालय त्रास देऊ शकत नाहीत.",
+          "पीडित कुटुंब MACT न्यायाधिकरणात नुकसानभरपाईसाठी दावा करू शकते."
+        ]
+      }
+    }
+  },
+  {
+    "id": "national-food-security-act",
+    "letter": "N",
+    "name": "National Food Security Act, 2013",
+    "year": "2013",
+    "category": "Welfare & Ration Rights",
+    "helpline": "1967",
+    "official_url": "https://nfsa.gov.in/",
+    "translations": {
+      "en": {
+        "title": "National Food Security Act, 2013 (Ration Rights)",
+        "simple_meaning": "Gives eligible households subsidized or free food grains through Ration Shops and One Nation One Ration Card.",
+        "key_rights": [
+          "You can collect ration from any fair price shop using One Nation One Ration Card.",
+          "Call state ration helpline 1967 if a dealer denies ration or under-weighs grains."
+        ]
+      },
+      "hi": {
+        "title": "राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 (राशन अधिकार)",
+        "simple_meaning": "पात्र परिवारों को राशन दुकान से सस्ता या मुफ्त अनाज और वन नेशन वन राशन कार्ड देने वाला कानून।",
+        "key_rights": [
+          "आप देश के किसी भी राज्य में अपने राशन कार्ड से अनाज ले सकते हैं।",
+          "कम तौलने या राशन न देने पर 1967 पर शिकायत करें।"
+        ]
+      },
+      "mr": {
+        "title": "राष्ट्रीय अन्न सुरक्षा कायदा, २०१३ (रेशन हक्क)",
+        "simple_meaning": "पात्र कुटुंबांना स्वस्त दरात किंवा मोफत धान्य व वन नेशन वन रेशन कार्ड देणारा कायदा.",
+        "key_rights": [
+          "तुम्ही कोणत्याही रेशन दुकानातून तुमचे धान्य घेऊ शकता.",
+          "धान्य नाकारल्यास किंवा कमी दिल्यास १९६७ वर तक्रार करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "payment-of-gratuity-act",
+    "letter": "P",
+    "name": "Payment of Gratuity Act, 1972",
+    "year": "1972",
+    "category": "Workers & Employment",
+    "helpline": "15100",
+    "official_url": "https://labour.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Payment of Gratuity Act, 1972",
+        "simple_meaning": "Gives a lump-sum thank-you payment (gratuity) when a worker leaves or retires after 5 years of service.",
+        "key_rights": [
+          "Applies to employees who complete 5 years of continuous work in establishments with 10+ staff.",
+          "If unpaid within 30 days of leaving, interest can be claimed."
+        ]
+      },
+      "hi": {
+        "title": "ग्रेच्युटी भुगतान अधिनियम, 1972",
+        "simple_meaning": "किसी संस्थान में 5 साल काम पूरा करने के बाद नौकरी छोड़ने या रिटायर होने पर एकमुश्त रकम पाने का हक।",
+        "key_rights": [
+          "10+ कर्मचारियों वाले संस्थान में 5 वर्ष लगातार सेवा पर ग्रेच्युटी मिलती है।",
+          "30 दिन में भुगतान न होने पर ब्याज सहित दावा किया जा सकता है।"
+        ]
+      },
+      "mr": {
+        "title": "ग्रॅच्युइटी कायदा, १९७२",
+        "simple_meaning": "सलग ५ वर्षे सेवा पूर्ण केल्यावर नोकरी सोडताना किंवा निवृत्त होताना एकरकमी निधी मिळण्याचा हक्क.",
+        "key_rights": [
+          "१०+ कर्मचारी असलेल्या संस्थेत ५ वर्षे काम केल्यावर ग्रॅच्युइटी मिळते.",
+          "३० दिवसांत रक्कम न मिळाल्यास व्याजासह मागणी करता येते."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pocso-act",
+    "letter": "P",
+    "name": "Protection of Children from Sexual Offences (POCSO) Act, 2012",
+    "year": "2012",
+    "category": "Child Protection",
+    "helpline": "1098",
+    "official_url": "https://wcd.nic.in/",
+    "translations": {
+      "en": {
+        "title": "POCSO Act, 2012 (Child Protection)",
+        "simple_meaning": "Strict law protecting boys and girls under 18 from any form of sexual abuse or exploitation.",
+        "key_rights": [
+          "Child's identity is kept strictly confidential; statement is recorded in a child-friendly manner.",
+          "Report immediately to police (112) or Childline (1098)."
+        ]
+      },
+      "hi": {
+        "title": "पॉक्सो (POCSO) अधिनियम, 2012",
+        "simple_meaning": "18 वर्ष से कम उम्र के लड़के और लड़कियों को किसी भी यौन शोषण से बचाने वाला सख्त कानून।",
+        "key_rights": [
+          "बच्चे की पहचान पूरी तरह गुप्त रखी जाती है और बयान बच्चों के अनुकूल माहौल में लिया जाता है।",
+          "तुरंत 112 या चाइल्डलाइन 1098 पर रिपोर्ट करें।"
+        ]
+      },
+      "mr": {
+        "title": "पॉक्सो (POCSO) कायदा, २०१२",
+        "simple_meaning": "१८ वर्षांखालील सर्व मुला-मुलींचे लैंगिक शोषणापासून संरक्षण करणारा कठोर कायदा.",
+        "key_rights": [
+          "मुलाची ओळख पूर्णपणे गुप्त ठेवली जाते आणि तपास बालस्नेही पद्धतीने होतो.",
+          "तात्काळ ११२ किंवा चाइल्डलाइन १०९८ वर तक्रार करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "domestic-violence-act",
+    "letter": "P",
+    "name": "Protection of Women from Domestic Violence Act, 2005",
+    "year": "2005",
+    "category": "Women & Family Protection",
+    "helpline": "181",
+    "official_url": "https://wcd.nic.in/",
+    "translations": {
+      "en": {
+        "title": "Protection of Women from Domestic Violence Act, 2005",
+        "simple_meaning": "Protects women from physical, verbal, emotional, or economic abuse inside the family home.",
+        "key_rights": [
+          "Provides court protection orders, safe right to stay in the shared home, and monthly maintenance.",
+          "Call Women Helpline 181 or NALSA 15100 for free legal help."
+        ]
+      },
+      "hi": {
+        "title": "घरेलू हिंसा से महिलाओं का संरक्षण अधिनियम, 2005",
+        "simple_meaning": "घर के भीतर शारीरिक, मानसिक या आर्थिक हिंसा झेल रही महिलाओं को सुरक्षा और सहारा देने वाला कानून।",
+        "key_rights": [
+          "महिला को सुरक्षा आदेश, घर में रहने का अधिकार और गुजारा भत्ता मिल सकता है।",
+          "मुफ्त मदद के लिए महिला हेल्पलाइन 181 या NALSA 15100 पर कॉल करें।"
+        ]
+      },
+      "mr": {
+        "title": "कौटुंबिक हिंसाचारापासून महिलांचे संरक्षण कायदा, २००५",
+        "simple_meaning": "घरातील शारीरिक, मानसिक किंवा आर्थिक हिंसाचारापासून महिलांचे संरक्षण करणारा कायदा.",
+        "key_rights": [
+          "संरक्षण आदेश, घरात राहण्याचा हक्क आणि मासिक पोटगी मिळू शकते.",
+          "मोफत मदतीसाठी १८१ किंवा NALSA १५१०० वर कॉल करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "rera-act",
+    "letter": "R",
+    "name": "Real Estate (Regulation and Development) Act, 2016 (RERA)",
+    "year": "2016",
+    "category": "Housing & Property",
+    "helpline": "15100",
+    "official_url": "https://maharera.maharashtra.gov.in/",
+    "translations": {
+      "en": {
+        "title": "RERA Act, 2016 (Homebuyer Protection)",
+        "simple_meaning": "Protects flat/home buyers from builder delays, fake promises, and unfair charges.",
+        "key_rights": [
+          "Builders must register projects on state RERA (e.g. MahaRERA) and deliver on promised dates.",
+          "Buyers can claim refund with interest or delay compensation if possession is delayed."
+        ]
+      },
+      "hi": {
+        "title": "रेरा (RERA) अधिनियम, 2016 (घर खरीदार सुरक्षा)",
+        "simple_meaning": "फ्लैट या घर खरीदने वालों को बिल्डर की देरी और धोखाधड़ी से बचाने वाला कानून।",
+        "key_rights": [
+          "बिल्डर को प्रोजेक्ट RERA में रजिस्टर करना और तय समय पर कब्जा देना जरूरी है।",
+          "देरी होने पर खरीदार ब्याज सहित रिफंड या मुआवजा मांग सकता है।"
+        ]
+      },
+      "mr": {
+        "title": "रेरा (RERA) कायदा, २०१६ (घर खरेदीदार संरक्षण)",
+        "simple_meaning": "घर किंवा फ्लॅट घेणाऱ्यांचे बिल्डरच्या विलंबापासून व फसवणुकीपासून रक्षण करणारा कायदा.",
+        "key_rights": [
+          "बिल्डरने प्रकल्प RERA (उदा. MahaRERA) मध्ये नोंदणीकृत करणे आवश्यक आहे.",
+          "विलंब झाल्यास ग्राहक व्याजासह पैसे परत किंवा नुकसानभरपाई मागू शकतो."
+        ]
+      }
+    }
+  },
+  {
+    "id": "rte-act",
+    "letter": "R",
+    "name": "Right to Education (RTE) Act, 2009",
+    "year": "2009",
+    "category": "Education & Child Rights",
+    "helpline": "1098",
+    "official_url": "https://www.education.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Right to Education (RTE) Act, 2009",
+        "simple_meaning": "Guarantees free and compulsory school education for every child aged 6 to 14 years.",
+        "key_rights": [
+          "No child can be denied admission due to lack of documents or held back from free schooling.",
+          "Reserves 25% entry-level seats in private schools for disadvantaged / weaker sections."
+        ]
+      },
+      "hi": {
+        "title": "शिक्षा का अधिकार (RTE) अधिनियम, 2009",
+        "simple_meaning": "6 से 14 वर्ष के हर बच्चे को मुफ्त और अनिवार्य स्कूली शिक्षा का कानूनी अधिकार।",
+        "key_rights": [
+          "दस्तावेजों की कमी के कारण किसी बच्चे को स्कूल में प्रवेश से नहीं रोका जा सकता।",
+          "निजी स्कूलों में कमजोर वर्ग के बच्चों के लिए 25% सीटें आरक्षित होती हैं।"
+        ]
+      },
+      "mr": {
+        "title": "शिक्षणाचा हक्क (RTE) कायदा, २००९",
+        "simple_meaning": "६ ते १४ वयोगटातील प्रत्येक मुलाला मोफत व सक्तीचे शालेय शिक्षण देणारा कायदा.",
+        "key_rights": [
+          "कागदपत्रांच्या अभावामुळे कोणत्याही मुलाला शाळेत प्रवेश नाकारता येत नाही.",
+          "खाजगी शाळांमध्ये आर्थिकदृष्ट्या दुर्बल घटकांसाठी २५% जागा राखीव असतात."
+        ]
+      }
+    }
+  },
+  {
+    "id": "rti-act",
+    "letter": "R",
+    "name": "Right to Information (RTI) Act, 2005",
+    "year": "2005",
+    "category": "Transparency & Governance",
+    "helpline": "15100",
+    "official_url": "https://rtionline.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Right to Information (RTI) Act, 2005",
+        "simple_meaning": "Lets any citizen ask government offices for records, bills, or application status for Rs. 10 (free for BPL).",
+        "key_rights": [
+          "No reason needs to be given for requesting public information.",
+          "Public Information Officer (PIO) must generally reply within 30 days."
+        ]
+      },
+      "hi": {
+        "title": "सूचना का अधिकार (RTI) अधिनियम, 2005",
+        "simple_meaning": "किसी भी नागरिक को मात्र ₹10 में (BPL के लिए मुफ्त) सरकारी दफ्तर से जानकारी मांगने का अधिकार।",
+        "key_rights": [
+          "जानकारी मांगने का कारण बताना जरूरी नहीं है।",
+          "जन सूचना अधिकारी (PIO) को सामान्यतः 30 दिनों के भीतर जवाब देना होता है।"
+        ]
+      },
+      "mr": {
+        "title": "माहितीचा अधिकार (RTI) कायदा, २००५",
+        "simple_meaning": "कोणत्याही नागरिकाला फक्त ₹१० मध्ये (BPL साठी मोफत) सरकारी कार्यालयाकडून माहिती मागण्याचा हक्क.",
+        "key_rights": [
+          "माहिती मागण्याचे कारण देण्याची आवश्यकता नसते.",
+          "जन माहिती अधिकाऱ्याने (PIO) साधारणपणे ३० दिवसांत उत्तर देणे बंधनकारक असते."
+        ]
+      }
+    }
+  },
+  {
+    "id": "rpwd-act",
+    "letter": "R",
+    "name": "Rights of Persons with Disabilities Act, 2016",
+    "year": "2016",
+    "category": "Equality & Accessibility",
+    "helpline": "15100",
+    "official_url": "https://depwd.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Rights of Persons with Disabilities (RPwD) Act, 2016",
+        "simple_meaning": "Protects equal opportunity, accessibility, education, and job reservation for persons with disabilities.",
+        "key_rights": [
+          "Covers 21 recognized disabilities and guarantees free legal aid under NALSA.",
+          "Prohibits discrimination in jobs, transport, and public buildings."
+        ]
+      },
+      "hi": {
+        "title": "दिव्यांगजन अधिकार अधिनियम, 2016",
+        "simple_meaning": "दिव्यांग नागरिकों को शिक्षा, रोजगार, सुलभता और समान अवसर की गारंटी देने वाला कानून।",
+        "key_rights": [
+          "21 प्रकार की दिव्यांगताओं को मान्यता और NALSA से मुफ्त कानूनी सहायता।",
+          "नौकरी, शिक्षा और सार्वजनिक स्थानों पर भेदभाव पर रोक।"
+        ]
+      },
+      "mr": {
+        "title": "दिव्यांग व्यक्ती हक्क कायदा, २०१६",
+        "simple_meaning": "दिव्यांग नागरिकांना शिक्षण, रोजगार, सुलभ प्रवेश आणि समान संधी देणारा कायदा.",
+        "key_rights": [
+          "२१ प्रकारच्या दिव्यांगत्वांना मान्यता आणि NALSA कडून मोफत कायदेशीर मदत.",
+          "नोकरी, शिक्षण आणि सार्वजनिक ठिकाणी भेदभावास मनाई."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sc-st-poa-act",
+    "letter": "S",
+    "name": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989",
+    "year": "1989",
+    "category": "Equality & Civil Rights",
+    "helpline": "14566",
+    "official_url": "https://socialjustice.gov.in/",
+    "translations": {
+      "en": {
+        "title": "SC/ST (Prevention of Atrocities) Act, 1989",
+        "simple_meaning": "Protects SC and ST citizens from caste-based violence, discrimination, and social boycott.",
+        "key_rights": [
+          "All SC/ST citizens are automatically eligible for free legal aid from NALSA.",
+          "National Helpline 14566 provides 24x7 support and complaint guidance."
+        ]
+      },
+      "hi": {
+        "title": "SC/ST (अत्याचार निवारण) अधिनियम, 1989",
+        "simple_meaning": "अनुसूचित जाति और जनजाति के नागरिकों को जातिगत हिंसा, अपमान और भेदभाव से बचाने वाला कानून।",
+        "key_rights": [
+          "SC/ST नागरिक NALSA से मुफ्त कानूनी सहायता के लिए स्वतः पात्र होते हैं।",
+          "सहायता के लिए टोल-फ्री हेल्पलाइन 14566 पर कॉल करें।"
+        ]
+      },
+      "mr": {
+        "title": "अनुसूचित जाती व जमाती (अत्याचार प्रतिबंधक) कायदा, १९८९",
+        "simple_meaning": "SC आणि ST नागरिकांना जातीय हिंसाचार, अपमान आणि भेदभावापासून संरक्षण देणारा कायदा.",
+        "key_rights": [
+          "SC/ST नागरिक NALSA कडून मोफत कायदेशीर मदतीस पात्र असतात.",
+          "मदतीसाठी टोल-फ्री हेल्पलाइन १४५६६ वर कॉल करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "posh-act",
+    "letter": "S",
+    "name": "Sexual Harassment of Women at Workplace (POSH) Act, 2013",
+    "year": "2013",
+    "category": "Women & Workplace Safety",
+    "helpline": "181",
+    "official_url": "https://shebox.wcd.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Workplace Sexual Harassment (POSH) Act, 2013",
+        "simple_meaning": "Protects women in offices, shops, factories, and domestic work from unwelcome sexual behaviour at work.",
+        "key_rights": [
+          "Workplaces with 10+ staff must have an Internal Committee; smaller/domestic workers can complain to the District Local Committee.",
+          "File online complaints on the SHe-Box portal (shebox.wcd.gov.in)."
+        ]
+      },
+      "hi": {
+        "title": "कार्यस्थल पर महिला यौन उत्पीड़न रोकथाम (POSH) अधिनियम, 2013",
+        "simple_meaning": "दफ्तर, दुकान, फैक्ट्री या घरेलू काम में महिलाओं को किसी भी यौन उत्पीड़न से बचाने वाला कानून।",
+        "key_rights": [
+          "10+ कर्मचारियों वाले संस्थान में आंतरिक समिति होना अनिवार्य है; छोटे संस्थान या घरेलू कामगार जिला समिति में शिकायत कर सकते हैं।",
+          "SHe-Box पोर्टल (shebox.wcd.gov.in) पर भी शिकायत दर्ज की जा सकती है।"
+        ]
+      },
+      "mr": {
+        "title": "कामाच्या ठिकाणी महिला लैंगिक छळ प्रतिबंधक (POSH) कायदा, २०१३",
+        "simple_meaning": "कार्यालय, दुकान, कारखाना किंवा घरकामात महिलांचे लैंगिक छळापासून संरक्षण करणारा कायदा.",
+        "key_rights": [
+          "१०+ कर्मचारी असलेल्या ठिकाणी अंतर्गत तक्रार समिती असणे बंधनकारक आहे; इतरांसाठी जिल्हा समिती असते.",
+          "SHe-Box पोर्टलवर (shebox.wcd.gov.in) ऑनलाइन तक्रार नोंदवता येते."
+        ]
+      }
+    }
+  },
+  {
+    "id": "transgender-persons-act",
+    "letter": "T",
+    "name": "Transgender Persons (Protection of Rights) Act, 2019",
+    "year": "2019",
+    "category": "Equality & Civil Rights",
+    "helpline": "15100",
+    "official_url": "https://transgender.dosje.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Transgender Persons (Protection of Rights) Act, 2019",
+        "simple_meaning": "Protects transgender persons' right to self-perceived identity and bans discrimination in jobs, housing, and healthcare.",
+        "key_rights": [
+          "Right to apply for an official Certificate of Identity online via the National Portal.",
+          "Prohibits unfair treatment in schools, hospitals, and workplaces."
+        ]
+      },
+      "hi": {
+        "title": "ट्रांसजेंडर व्यक्ति (अधिकारों का संरक्षण) अधिनियम, 2019",
+        "simple_meaning": "ट्रांसजेंडर नागरिकों को पहचान, शिक्षा, स्वास्थ्य, आवास और रोजगार में समान अधिकार देने वाला कानून।",
+        "key_rights": [
+          "राष्ट्रीय पोर्टल से आधिकारिक पहचान प्रमाण पत्र प्राप्त करने का अधिकार।",
+          "स्कूल, अस्पताल, किराए के घर और नौकरी में भेदभाव पर रोक।"
+        ]
+      },
+      "mr": {
+        "title": "तृतीयपंथी व्यक्ती (हक्क संरक्षण) कायदा, २०१९",
+        "simple_meaning": "तृतीयपंथी नागरिकांना ओळख, शिक्षण, आरोग्य, निवारा आणि रोजगारात समान हक्क देणारा कायदा.",
+        "key_rights": [
+          "राष्ट्रीय पोर्टलवरून अधिकृत ओळख प्रमाणपत्र मिळवण्याचा हक्क.",
+          "शाळा, रुग्णालय, घर आणि कामाच्या ठिकाणी भेदभावास मनाई."
+        ]
+      }
+    }
+  },
+  {
+    "id": "unorganised-workers-act",
+    "letter": "U",
+    "name": "Unorganised Workers' Social Security Act, 2008",
+    "year": "2008",
+    "category": "Workers & Welfare",
+    "helpline": "14434",
+    "official_url": "https://eshram.gov.in/",
+    "translations": {
+      "en": {
+        "title": "Unorganised Workers' Social Security Act, 2008 (e-Shram)",
+        "simple_meaning": "Supports daily-wage, farm, street-vendor, gig, and domestic workers with welfare and accident insurance schemes.",
+        "key_rights": [
+          "Register free on the e-Shram portal (eshram.gov.in) or call 14434 to access social security benefits.",
+          "Unorganized workers can get free legal aid via NALSA 15100."
+        ]
+      },
+      "hi": {
+        "title": "असंगठित कामगार सामाजिक सुरक्षा अधिनियम, 2008 (ई-श्रम)",
+        "simple_meaning": "दिहाड़ी मजदूर, किसान, रेहड़ी-पटरी, डिलीवरी व घरेलू कामगारों को सरकारी योजनाओं और बीमा से जोड़ने वाला कानून।",
+        "key_rights": [
+          "e-Shram पोर्टल (eshram.gov.in) या 14434 पर मुफ्त पंजीकरण कराएं।",
+          "असंगठित श्रमिक NALSA 15100 से मुफ्त कानूनी मदद पा सकते हैं।"
+        ]
+      },
+      "mr": {
+        "title": "असंघटित कामगार सामाजिक सुरक्षा कायदा, २००८ (ई-श्रम)",
+        "simple_meaning": "रोजंदारी, शेतमजूर, फेरीवाले, डिलिव्हरी आणि घरकाम करणाऱ्या कामगारांना विमा व कल्याणकारी योजना देणारा कायदा.",
+        "key_rights": [
+          "e-Shram पोर्टल (eshram.gov.in) किंवा १४४३४ वर मोफत नोंदणी करता येते.",
+          "असंघटित कामगारांना NALSA १५१०० कडून मोफत कायदेशीर मदत मिळते."
+        ]
+      }
+    }
+  }
+]

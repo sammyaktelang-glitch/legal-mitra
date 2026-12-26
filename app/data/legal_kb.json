@@ -1,0 +1,488 @@
+[
+  {
+    "id": "free-legal-aid",
+    "topic": "Free Legal Aid",
+    "icon": "⚖️",
+    "keywords": [
+      "free legal aid", "legal aid", "free lawyer", "nalsa", "section 12",
+      "cannot afford lawyer", "poor", "legal services authority",
+      "मुफ्त कानूनी सहायता", "निःशुल्क विधिक सहायता", "वकील",
+      "मोफत कायदेशीर मदत", "मोफत वकील", "कायदेशीर मदत"
+    ],
+    "sample_questions": {
+      "en": "What is free legal aid and who can get it?",
+      "hi": "मुफ्त कानूनी सहायता क्या है और यह किसे मिल सकती है?",
+      "mr": "मोफत कायदेशीर मदत म्हणजे काय आणि ती कोणाला मिळू शकते?"
+    },
+    "source": {
+      "title": "National Legal Services Authority (NALSA) – Legal Services Authorities Act, 1987 (Section 12)",
+      "url": "https://nalsa.gov.in/",
+      "helpline": "15100"
+    },
+    "related_service_ids": ["nalsa", "tele-law", "pune-dlsa"],
+    "content": {
+      "en": {
+        "title": "Free Legal Aid (Free Lawyer & Court Help)",
+        "summary": "If you cannot afford a lawyer, the government provides a lawyer and pays court expenses for free through NALSA.",
+        "simple_explanation": "Free legal aid means getting a qualified lawyer, legal advice, and help with court fees without paying money. Under Indian law (Section 12 of the Legal Services Authorities Act, 1987), women, children, SC/ST citizens, people with disabilities, industrial workers, people in custody, disaster victims, and families with low annual income (below the state limit, generally Rs. 1 lakh to Rs. 5 lakh depending on the state) can get free legal aid.",
+        "action_steps": [
+          "Call the toll-free NALSA helpline 15100 from any phone.",
+          "Visit your nearest District Legal Services Authority (DLSA) office inside the District Court building.",
+          "Or visit a local Common Service Centre (CSC) for Tele-Law video advice with a panel lawyer."
+        ]
+      },
+      "hi": {
+        "title": "मुफ्त कानूनी सहायता (बिना पैसे वकील और कोर्ट मदद)",
+        "summary": "यदि आप वकील का खर्च नहीं उठा सकते, तो सरकार NALSA के माध्यम से मुफ्त वकील और कोर्ट सहायता देती है।",
+        "simple_explanation": "मुफ्त कानूनी सहायता का मतलब है बिना पैसे दिए एक योग्य वकील, कानूनी सलाह और कोर्ट की फीस में मदद पाना। कानून (विधिक सेवा प्राधिकरण अधिनियम 1987 की धारा 12) के अनुसार महिलाएं, बच्चे, अनुसूचित जाति/जनजाति, दिव्यांग व्यक्ति, श्रमिक, हिरासत में व्यक्ति और कम आय वाले परिवार मुफ्त कानूनी मदद के हकदार हैं।",
+        "action_steps": [
+          "किसी भी फोन से टोल-फ्री हेल्पलाइन 15100 पर कॉल करें।",
+          "अपने नजदीकी जिला न्यायालय परिसर में स्थित जिला विधिक सेवा प्राधिकरण (DLSA) कार्यालय जाएं।",
+          "या नजदीकी जन सेवा केंद्र (CSC) पर जाकर टेली-लॉ (Tele-Law) से वकील से बात करें।"
+        ]
+      },
+      "mr": {
+        "title": "मोफत कायदेशीर मदत (विनामूल्य वकील व न्यायालयीन सहाय्य)",
+        "summary": "जर तुम्ही वकिलाचा खर्च करू शकत नसाल, तर सरकार NALSA मार्फत मोफत वकील आणि कायदेशीर मदत देते.",
+        "simple_explanation": "मोफत कायदेशीर मदत म्हणजे कोणतेही पैसे न देता अनुभवी वकील, कायदेशीर सल्ला आणि कोर्ट फीमध्ये मदत मिळणे. कायद्यानुसार (कलम १२, विधी सेवा प्राधिकरण कायदा १९८७) महिला, मुले, अनुसूचित जाती/जमातीतील नागरिक, दिव्यांग व्यक्ती, कामगार, कोठडीतील व्यक्ती आणि कमी उत्पन्न असलेले नागरिक मोफत कायदेशीर मदतीस पात्र आहेत.",
+        "action_steps": [
+          "कोणत्याही फोनवरून टोल-फ्री हेल्पलाइन १५१०० (15100) वर कॉल करा.",
+          "जवळच्या जिल्हा न्यायालयातील जिल्हा विधी सेवा प्राधिकरण (DLSA) कार्यालयात भेट द्या.",
+          "किंवा जवळच्या महा-ई-सेवा / CSC केंद्रावर टेली-लॉ (Tele-Law) द्वारे वकिलांचा सल्ला घ्या."
+        ]
+      }
+    }
+  },
+  {
+    "id": "find-legal-authority",
+    "topic": "Find Legal Services Authority",
+    "icon": "🏛️",
+    "keywords": [
+      "find legal services authority", "dlsa", "slsa", "taluka legal", "where to go for legal aid",
+      "legal aid office", "pune court", "maharashtra", "tele law", "umang",
+      "विधिक सेवा प्राधिकरण", "कानूनी मदद केंद्र", "कहाँ जाएं",
+      "विधी सेवा प्राधिकरण", "कायदेशीर मदत कुठे मिळेल", "न्यायालय"
+    ],
+    "sample_questions": {
+      "en": "How can I find a legal services authority near me?",
+      "hi": "मैं अपने नजदीकी विधिक सेवा प्राधिकरण (कानूनी सहायता केंद्र) का पता कैसे लगाऊं?",
+      "mr": "माझ्या जवळचे विधी सेवा प्राधिकरण (कायदेशीर मदत केंद्र) कसे शोधावे?"
+    },
+    "source": {
+      "title": "NALSA State & District Legal Services Authorities Directory & Tele-Law",
+      "url": "https://nalsa.gov.in/services/legal-aid/legal-services-authorities",
+      "helpline": "15100"
+    },
+    "related_service_ids": ["nalsa", "pune-dlsa", "tele-law", "umang"],
+    "content": {
+      "en": {
+        "title": "How to Find Your Nearest Legal Services Authority",
+        "summary": "Every Taluka, District, and State court in India has an official Legal Services Authority desk ready to help citizens.",
+        "simple_explanation": "Legal Services Authorities work at four levels: NALSA (National), SLSA (State), DLSA (District Court), and TLSC (Taluka Court). You can find your nearest office by calling 15100, checking the NALSA website, or visiting the front office inside your District Court. In Pune, for example, the Pune DLSA sits inside the Shivajinagar District Court complex.",
+        "action_steps": [
+          "Dial 15100 to ask the operator for your nearest District or Taluka Legal Services Committee address.",
+          "Visit the District Court 'Front Office' for legal aid (open during court working hours).",
+          "Use the NALSA Legal Services Portal or UMANG app to submit an online application with basic ID details."
+        ]
+      },
+      "hi": {
+        "title": "अपने नजदीकी विधिक सेवा प्राधिकरण को कैसे खोजें",
+        "summary": "भारत के हर तालुका, जिला और राज्य न्यायालय में नागरिकों की मदद के लिए कानूनी सहायता केंद्र मौजूद है।",
+        "simple_explanation": "विधिक सेवा प्राधिकरण चार स्तरों पर काम करते हैं: राष्ट्रीय (NALSA), राज्य (SLSA), जिला न्यायालय (DLSA) और तालुका स्तर (TLSC)। आप 15100 पर कॉल करके, NALSA वेबसाइट से या अपने जिला न्यायालय के 'फ्रंट ऑफिस' में जाकर पता कर सकते हैं।",
+        "action_steps": [
+          "15100 पर कॉल करें और अपने जिले या तालुका के कानूनी सहायता केंद्र का पता पूछें।",
+          "जिला न्यायालय के 'लीगल एड फ्रंट ऑफिस' में जाकर मदद मांगें।",
+          "NALSA पोर्टल या UMANG ऐप से ऑनलाइन आवेदन भी कर सकते हैं।"
+        ]
+      },
+      "mr": {
+        "title": "जवळचे विधी सेवा प्राधिकरण कसे शोधावे",
+        "summary": "भारतातील प्रत्येक तालुका, जिल्हा आणि राज्य न्यायालयात नागरिकांसाठी कायदेशीर मदत केंद्र असते.",
+        "simple_explanation": "विधी सेवा प्राधिकरण चार स्तरांवर काम करतात: राष्ट्रीय (NALSA), राज्य (SLSA), जिल्हा न्यायालय (DLSA) आणि तालुका (TLSC). तुम्ही १५१०० वर कॉल करून किंवा तुमच्या जिल्हा न्यायालयातील 'फ्रंट ऑफिस' मध्ये जाऊन जवळचे केंद्र शोधू शकता. पुणे येथे हे कार्यालय शिवाजीनगर जिल्हा न्यायालयात आहे.",
+        "action_steps": [
+          "१५१०० (15100) वर कॉल करून तुमच्या जिल्हा किंवा तालुका विधी सेवा समितीचा पत्ता विचारा.",
+          "जिल्हा न्यायालयाच्या कायदेशीर मदत 'फ्रंट ऑफिस' ला भेट द्या.",
+          "NALSA पोर्टल किंवा UMANG ॲपवरून ऑनलाइन अर्ज करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "consumer-rights",
+    "topic": "Consumer Rights",
+    "icon": "🛒",
+    "keywords": [
+      "consumer rights", "defective product", "cheated by shop", "refund", "overcharging",
+      "mrp", "consumer court", "consumer helpline", "1915", "e-daakhil", "warranty",
+      "उपभोक्ता अधिकार", "खराब सामान", "धोखाधड़ी", "रिफंड",
+      "ग्राहक हक्क", "खराब वस्तू", "फसवणूक", "परतावा"
+    ],
+    "sample_questions": {
+      "en": "What are my basic consumer rights if I get a defective product or poor service?",
+      "hi": "यदि मुझे खराब सामान या गलत सेवा मिले तो मेरे मुख्य उपभोक्ता अधिकार क्या हैं?",
+      "mr": "मला खराब वस्तू किंवा चुकीची सेवा मिळाल्यास माझे मूलभूत ग्राहक हक्क कोणते आहेत?"
+    },
+    "source": {
+      "title": "Consumer Protection Act, 2019 & National Consumer Helpline (NCH)",
+      "url": "https://consumerhelpline.gov.in/",
+      "helpline": "1915"
+    },
+    "related_service_ids": ["consumer-helpline", "umang", "nalsa"],
+    "content": {
+      "en": {
+        "title": "Your Basic Consumer Rights",
+        "summary": "If a seller overcharges above MRP, gives a defective product, or refuses promised service, the law protects you.",
+        "simple_explanation": "Under the Consumer Protection Act, 2019, every buyer has six key rights: (1) Right to Safety from dangerous goods, (2) Right to Be Informed about price, weight, and expiry, (3) Right to Choose freely, (4) Right to Be Heard if something goes wrong, (5) Right to Seek Compensation/Refund, and (6) Right to Consumer Education. Always keep your bill or payment receipt (even UPI screenshot) as proof.",
+        "action_steps": [
+          "First contact the seller or company customer care and keep a record of your complaint.",
+          "Call the National Consumer Helpline at 1915 or message on WhatsApp (+91 8800001915) for free mediation.",
+          "If unresolved, file a formal complaint online on the e-Jagriti / e-Daakhil portal or at your District Consumer Commission."
+        ]
+      },
+      "hi": {
+        "title": "आपके मुख्य उपभोक्ता अधिकार",
+        "summary": "यदि कोई दुकानदार MRP से ज्यादा पैसे ले, खराब सामान दे या सही सेवा न दे, तो कानून आपकी रक्षा करता है।",
+        "simple_explanation": "उपभोक्ता संरक्षण अधिनियम 2019 के तहत हर ग्राहक को 6 अधिकार मिलते हैं: सुरक्षा का अधिकार, सही जानकारी (कीमत, वजन, एक्सपायरी) पाने का अधिकार, चुनने का अधिकार, शिकायत सुने जाने का अधिकार, नुकसान या पैसे वापस पाने (मुआवजे) का अधिकार, और जागरूकता का अधिकार। हमेशा बिल या UPI पेमेंट रसीद संभाल कर रखें।",
+        "action_steps": [
+          "पहले दुकानदार या कंपनी के कस्टमर केयर से लिखित या फोन पर शिकायत करें।",
+          "राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 पर कॉल करें या 8800001915 पर व्हाट्सऐप करें।",
+          "समाधान न होने पर e-Jagriti / e-Daakhil पोर्टल या जिला उपभोक्ता आयोग में शिकायत दर्ज करें।"
+        ]
+      },
+      "mr": {
+        "title": "तुमचे मूलभूत ग्राहक हक्क",
+        "summary": "जर दुकानदाराने MRP पेक्षा जास्त पैसे घेतले, खराब वस्तू दिली किंवा सेवा नाकारली, तर कायदा तुमचे संरक्षण करतो.",
+        "simple_explanation": "ग्राहक संरक्षण कायदा २०१९ नुसार प्रत्येक ग्राहकाला ६ मुख्य हक्क आहेत: सुरक्षिततेचा हक्क, किंमत व माहितीचा हक्क, निवडीचा हक्क, तक्रार ऐकली जाण्याचा हक्क, नुकसानभरपाई मिळण्याचा हक्क आणि ग्राहक शिक्षणाचा हक्क. पुरावा म्हणून खरेदीचे बिल किंवा UPI पावती जपून ठेवा.",
+        "action_steps": [
+          "प्रथम विक्रेता किंवा कंपनीच्या ग्राहक सेवेशी संपर्क साधून तक्रार नोंदवा.",
+          "राष्ट्रीय ग्राहक हेल्पलाइन १९१५ (1915) वर कॉल करा किंवा ८८००००१९१५ वर व्हॉट्सॲप मेसेज करा.",
+          "प्रश्न न सुटल्यास e-Jagriti / e-Daakhil पोर्टलवर किंवा जिल्हा ग्राहक आयोगात तक्रार दाखल करा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "filing-complaint-fir",
+    "topic": "Filing a Complaint / FIR",
+    "icon": "📝",
+    "keywords": [
+      "file complaint", "fir", "zero fir", "police station", "police refuses fir",
+      "missing", "theft", "assault", "nc", "e-fir", "112", "bnss",
+      "शिकायत दर्ज", "एफआईआर", "पुलिस रिपोर्ट", "जीरो एफआईआर",
+      "तक्रार दाखल", "एफआयआर", "पोलिस तक्रार", "झिरो एफआयआर"
+    ],
+    "sample_questions": {
+      "en": "Where and how can I file a police complaint or FIR?",
+      "hi": "मैं पुलिस शिकायत या FIR कहाँ और कैसे दर्ज करा सकता हूँ?",
+      "mr": "मी पोलिस तक्रार किंवा FIR कुठे आणि कशी दाखल करू शकतो?"
+    },
+    "source": {
+      "title": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 – Section 173 (FIR & Zero FIR) & Emergency 112",
+      "url": "https://www.mha.gov.in/",
+      "helpline": "112"
+    },
+    "related_service_ids": ["emergency-112", "nalsa", "ecourts"],
+    "content": {
+      "en": {
+        "title": "How to File a Police Complaint or FIR",
+        "summary": "You can file an FIR at ANY police station (Zero FIR), even if the incident happened in another area, and get a free copy.",
+        "simple_explanation": "An FIR (First Information Report) is the official written record of a serious (cognizable) crime like theft, assault, or fraud. Under current Indian law (BNSS Section 173), you can give information in person, orally (the police must write it down and read it back to you), or electronically (e-FIR). Under Zero FIR, any police station must register your complaint regardless of where the crime happened. You have the right to receive a free copy of the FIR.",
+        "action_steps": [
+          "In an immediate emergency, call 112 right away.",
+          "Go to the nearest police station and tell the officer what happened; they must write it down and read it to you if you cannot write.",
+          "Collect your free stamped copy of the FIR with the FIR number. If the station refuses, write to the Superintendent of Police (SP) or approach a Magistrate / DLSA."
+        ]
+      },
+      "hi": {
+        "title": "पुलिस शिकायत या FIR कैसे दर्ज करें",
+        "summary": "आप किसी भी पुलिस थाने में शिकायत (Zero FIR) दर्ज करा सकते हैं, चाहे घटना कहीं भी हुई हो, और मुफ्त कॉपी पा सकते हैं।",
+        "simple_explanation": "FIR (प्रथम सूचना रिपोर्ट) चोरी, मारपीट या धोखाधड़ी जैसे गंभीर अपराध की पहली सरकारी रिपोर्ट होती है। भारतीय कानून (BNSS धारा 173) के अनुसार आप थाने जाकर बोलकर रिपोर्ट लिखा सकते हैं—पुलिस को आपकी बात लिखकर पढ़कर सुनानी होगी। 'जीरो FIR' के तहत कोई भी थाना क्षेत्र की परवाह किए बिना रिपोर्ट लिखने से मना नहीं कर सकता। आपको FIR की एक मुफ्त कॉपी पाने का पूरा अधिकार है।",
+        "action_steps": [
+          "तुरंत मदद या खतरे की स्थिति में 112 पर कॉल करें।",
+          "नजदीकी पुलिस थाने जाएं और पूरी बात बताएं; लिखना न आने पर पुलिस अधिकारी खुद लिखकर आपको पढ़कर सुनाएंगे।",
+          "FIR नंबर वाली मुफ्त कॉपी जरूर लें। यदि थाना रिपोर्ट न लिखे, तो पुलिस अधीक्षक (SP) को लिखें या मजिस्ट्रेट / DLSA की मदद लें।"
+        ]
+      },
+      "mr": {
+        "title": "पोलिस तक्रार किंवा FIR कशी दाखल करावी",
+        "summary": "घटना कुठेही घडली असली तरी तुम्ही कोणत्याही पोलिस ठाण्यात 'झिरो FIR' दाखल करू शकता आणि मोफत प्रत मिळवू शकता.",
+        "simple_explanation": "FIR (प्रथम माहिती अहवाल) म्हणजे चोरी, मारहाण किंवा फसवणूक यांसारख्या गंभीर गुन्ह्याची पहिली अधिकृत नोंद असते. कायद्यानुसार (BNSS कलम १७३) तुम्ही स्वतः जाऊन तोंडी माहिती देऊ शकता—तुम्हाला लिहिता येत नसल्यास पोलिसांनी ती लिहून तुम्हाला वाचून दाखवणे बंधनकारक आहे. 'झिरो FIR' मुळे कोणतेही पोलिस ठाणे हद्दीचे कारण देऊन तक्रार नाकारू शकत नाही. तुम्हाला FIR ची मोफत प्रत मिळण्याचा हक्क आहे.",
+        "action_steps": [
+          "तात्काळ मदतीसाठी ११२ (112) या क्रमांकावर कॉल करा.",
+          "जवळच्या पोलिस ठाण्यात जाऊन घडलेला प्रकार सांगा; पोलिस तो लिहून तुम्हाला वाचून दाखवतील.",
+          "FIR क्रमांक असलेली मोफत प्रत घ्या. जर ठाण्याने नोंद घेतली नाही, तर पोलिस अधीक्षक (SP) किंवा जिल्हा विधी सेवा प्राधिकरणाकडे (DLSA) जा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cyber-fraud",
+    "topic": "Cyber Crime & UPI Fraud",
+    "icon": "📱",
+    "keywords": [
+      "cyber crime", "online fraud", "upi scam", "bank fraud", "otp scam",
+      "hacked", "1930", "cybercrime.gov.in", "lost money online",
+      "ऑनलाइन ठगी", "यूपीआई फ्रॉड", "साइबर क्राइम",
+      "ऑनलाईन फसवणूक", "सायबर गुन्हा", "पैसे गेले"
+    ],
+    "sample_questions": {
+      "en": "Someone cheated me on UPI or phone call—what should I do right now?",
+      "hi": "किसी ने फोन कॉल या UPI से मेरे पैसे ठग लिए—मैं अभी क्या करूँ?",
+      "mr": "कोणीतरी फोन कॉल किंवा UPI द्वारे माझी फसवणूक केली आहे—मी आता काय करावे?"
+    },
+    "source": {
+      "title": "National Cyber Crime Reporting Portal & Helpline 1930 (Ministry of Home Affairs)",
+      "url": "https://cybercrime.gov.in/",
+      "helpline": "1930"
+    },
+    "related_service_ids": ["cyber-1930", "emergency-112"],
+    "content": {
+      "en": {
+        "title": "What to Do After Online or UPI Fraud",
+        "summary": "Call 1930 immediately—reporting within the first few hours helps freeze the scammer's bank account.",
+        "simple_explanation": "If money is stolen through a fake UPI link, OTP call, or online scam, speed is the most important thing. The Government of India runs a 24x7 helpline (1930) connected directly to banks so stolen money can be put on hold before the scammer withdraws it.",
+        "action_steps": [
+          "Dial 1930 immediately (keep your transaction ID, bank name, and scammer's phone/UPI ID ready).",
+          "Also call your bank's helpline to block your card or UPI if needed.",
+          "File the full complaint on cybercrime.gov.in or at your local police station with the 1930 acknowledgement number."
+        ]
+      },
+      "hi": {
+        "title": "ऑनलाइन या UPI ठगी होने पर तुरंत क्या करें",
+        "summary": "तुरंत 1930 पर कॉल करें—शुरुआती घंटों में शिकायत करने से ठग के बैंक खाते में पैसे रोके जा सकते हैं।",
+        "simple_explanation": "यदि फर्जी UPI लिंक, OTP कॉल या किसी ऐप से आपके पैसे कट जाएं, तो तुरंत कदम उठाएं। भारत सरकार की 1930 हेल्पलाइन सीधे बैंकों से जुड़ी है जो ठग के खाते में गए पैसे को फ्रीज करने में मदद करती है।",
+        "action_steps": [
+          "बिना देर किए 1930 पर कॉल करें (ट्रांजेक्शन नंबर और ठग का नंबर/UPI आईडी पास रखें)।",
+          "जरूरत हो तो अपने बैंक को कॉल करके कार्ड या UPI ब्लॉक कराएं।",
+          "cybercrime.gov.in पर या नजदीकी थाने में जाकर अपनी शिकायत दर्ज कराएं।"
+        ]
+      },
+      "mr": {
+        "title": "ऑनलाईन किंवा UPI फसवणूक झाल्यास ताबडतोब काय करावे",
+        "summary": "लगेच १९३० (1930) वर कॉल करा—पहिल्या काही तासांत तक्रार केल्यास फसवणूक करणाऱ्याच्या खात्यातील पैसे गोठवले जाऊ शकतात.",
+        "simple_explanation": "बनावट UPI लिंक, OTP कॉल किंवा ऑनलाइन फसवणुकीतून पैसे गेल्यास वेळ वाया घालवू नका. भारत सरकारची १९३० हेल्पलाइन थेट बँकांशी जोडलेली आहे, ज्यामुळे पैसे काढण्यापूर्वीच ते थांबवता येतात.",
+        "action_steps": [
+          "तात्काळ १९३० (1930) वर कॉल करा (व्यवहार क्रमांक व समोरच्याचा नंबर/UPI तयार ठेवा).",
+          "गरज असल्यास तुमच्या बँकेला कळवून कार्ड किंवा UPI बंद करा.",
+          "cybercrime.gov.in पोर्टलवर किंवा जवळच्या पोलिस ठाण्यात तक्रार नोंदवा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "workers-wages-rights",
+    "topic": "Worker & Wage Rights",
+    "icon": "🛠️",
+    "keywords": [
+      "salary not paid", "minimum wage", "labour rights", "worker", "factory",
+      "construction worker", "unpaid wages", "overtime", "epf",
+      "मजदूरी", "वेतन नहीं मिला", "न्यूनतम मजदूरी", "श्रमिक अधिकार",
+      "पगार मिळाला नाही", "किमान वेतन", "कामगार हक्क", "मजुरी"
+    ],
+    "sample_questions": {
+      "en": "My employer is not paying my wages or paying less than minimum wage. What can I do?",
+      "hi": "मेरा मालिक मुझे मजदूरी नहीं दे रहा है या बहुत कम पैसे दे रहा है। मैं क्या कर सकता हूँ?",
+      "mr": "माझा मालक माझा पगार किंवा मजुरी देत नाहीये किंवा खूप कमी देत आहे. मी काय करू शकतो?"
+    },
+    "source": {
+      "title": "Code on Wages / Minimum Wages Act & Labour Commissioner Helpline",
+      "url": "https://labour.gov.in/",
+      "helpline": "15100"
+    },
+    "related_service_ids": ["nalsa", "tele-law", "umang"],
+    "content": {
+      "en": {
+        "title": "Rights of Workers & Unpaid Wages",
+        "summary": "Every worker has a legal right to receive at least the government-fixed minimum wage on time, without unfair deductions.",
+        "simple_explanation": "Whether you work in a shop, factory, construction site, or domestic role, your employer cannot pay below the state minimum wage or withhold your earned salary. Industrial and unorganized workers are also eligible for free legal aid through NALSA.",
+        "action_steps": [
+          "Keep any proof of your work (attendance photo, messages, bank transfers, or co-worker witness).",
+          "Send a simple written request or visit your local Labour Commissioner's office.",
+          "Contact NALSA (15100) or Tele-Law to get free help filing a wage claim."
+        ]
+      },
+      "hi": {
+        "title": "श्रमिकों के अधिकार और बकाया मजदूरी",
+        "summary": "हर कामगार को सरकार द्वारा तय न्यूनतम मजदूरी समय पर पाने का कानूनी अधिकार है।",
+        "simple_explanation": "चाहे आप दुकान, फैक्ट्री, निर्माण कार्य या घरेलू काम में लगे हों, मालिक तय न्यूनतम मजदूरी से कम पैसे नहीं दे सकता और न ही काम का पैसा रोक सकता है। श्रमिकों को NALSA से मुफ्त कानूनी मदद भी मिलती है।",
+        "action_steps": [
+          "अपने काम का कोई भी सबूत (हाजिरी, मैसेज, बैंक एंट्री या साथी मजदूर) संभाल कर रखें।",
+          "नजदीकी श्रम आयुक्त (Labour Commissioner) कार्यालय में शिकायत करें।",
+          "मुफ्त कानूनी मदद के लिए 15100 (NALSA) या टेली-लॉ से संपर्क करें।"
+        ]
+      },
+      "mr": {
+        "title": "कामगारांचे हक्क आणि थकीत मजुरी",
+        "summary": "प्रत्येक कामगाराला सरकारने ठरवलेले किमान वेतन वेळेत मिळण्याचा कायदेशीर हक्क आहे.",
+        "simple_explanation": "तुम्ही दुकानात, कारखान्यात, बांधकामावर किंवा घरकाम करत असलात तरी मालक ठरलेल्या किमान वेतनापेक्षा कमी पैसे देऊ शकत नाही किंवा पगार अडवून ठेवू शकत नाही. कामगारांना NALSA मार्फत मोफत कायदेशीर मदत मिळते.",
+        "action_steps": [
+          "कामाचा पुरावा (हजेरीचा फोटो, मेसेज, बँक व्यवहार किंवा सहकाऱ्याची साक्ष) ठेवा.",
+          "जवळच्या कामगार आयुक्त (Labour Commissioner) कार्यालयात तक्रार द्या.",
+          "मोफत कायदेशीर मदतीसाठी १५१०० (NALSA) किंवा टेली-लॉ वर संपर्क साधा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "women-senior-rights",
+    "topic": "Women & Senior Citizen Rights",
+    "icon": "🛡️",
+    "keywords": [
+      "domestic violence", "women helpline", "181", "maintenance", "senior citizen",
+      "elder abuse", "parents maintenance", "harassment", "mahila", "dowry",
+      "घरेलू हिंसा", "महिला हेल्पलाइन", "वरिष्ठ नागरिक", "माता पिता भरण पोषण",
+      "कौटुंबिक हिंसाचार", "महिला हेल्पलाइन", "ज्येष्ठ नागरिक", "पोटगी"
+    ],
+    "sample_questions": {
+      "en": "What help is available for women facing domestic violence or senior citizens denied care?",
+      "hi": "घरेलू हिंसा की शिकार महिलाओं या देखभाल से वंचित बुजुर्गों के लिए क्या कानूनी मदद है?",
+      "mr": "कौटुंबिक हिंसाचार सहन करणाऱ्या महिलांसाठी किंवा ज्येष्ठ नागरिकांसाठी कोणती कायदेशीर मदत उपलब्ध आहे?"
+    },
+    "source": {
+      "title": "Protection of Women from Domestic Violence Act, 2005 & Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+      "url": "https://wcd.nic.in/",
+      "helpline": "181"
+    },
+    "related_service_ids": ["women-181", "nalsa", "pune-dlsa"],
+    "content": {
+      "en": {
+        "title": "Protection for Women & Senior Citizens",
+        "summary": "Women get free legal aid regardless of income, and senior citizens can claim maintenance and protection from neglect.",
+        "simple_explanation": "Under Indian law, every woman—regardless of her family income—is automatically entitled to free legal aid from NALSA. Under the Domestic Violence Act, women can seek protection orders, safe residence, and financial support. Under the Senior Citizens Act, parents and elders aged 60+ who cannot support themselves can apply to a simple Maintenance Tribunal (no lawyer required) to get monthly care money from adult children.",
+        "action_steps": [
+          "Women in distress can call 181 (Women Helpline) or 112 at any hour.",
+          "Senior citizens can call the Elder Line 14567 or apply to the Sub-Divisional Officer (Maintenance Tribunal).",
+          "Call 15100 (NALSA) for a free lawyer to file protection or maintenance applications."
+        ]
+      },
+      "hi": {
+        "title": "महिलाओं और वरिष्ठ नागरिकों की कानूनी सुरक्षा",
+        "summary": "हर महिला को बिना किसी आय सीमा के मुफ्त वकील मिलता है, और बुजुर्ग अपने बच्चों से भरण-पोषण का हक मांग सकते हैं।",
+        "simple_explanation": "भारतीय कानून के तहत हर महिला, चाहे उसकी आय कुछ भी हो, NALSA से मुफ्त कानूनी सहायता की हकदार है। घरेलू हिंसा कानून से महिला को सुरक्षा, रहने का हक और आर्थिक मदद मिल सकती है। वहीं 60 वर्ष से अधिक उम्र के माता-पिता भरण-पोषण कानून के तहत बिना वकील के भी अधिकरण (Tribunal) में मासिक खर्च के लिए आवेदन कर सकते हैं।",
+        "action_steps": [
+          "महिलाएं किसी भी समय 181 (महिला हेल्पलाइन) या 112 पर कॉल कर सकती हैं।",
+          "वरिष्ठ नागरिक एल्डर लाइन 14567 पर कॉल करें या SDM कार्यालय में आवेदन करें।",
+          "मुफ्त कानूनी मदद के लिए 15100 (NALSA) पर संपर्क करें।"
+        ]
+      },
+      "mr": {
+        "title": "महिला आणि ज्येष्ठ नागरिकांचे कायदेशीर हक्क",
+        "summary": "उत्पन्नाची कोणतीही अट न ठेवता प्रत्येक महिलेला मोफत वकील मिळतो, आणि ज्येष्ठ नागरिक पोटगी व संरक्षणाची मागणी करू शकतात.",
+        "simple_explanation": "कायद्यानुसार प्रत्येक महिलेला—उत्पन्न कितीही असले तरी—NALSA कडून मोफत कायदेशीर मदत मिळण्याचा हक्क आहे. कौटुंबिक हिंसाचार कायद्यानुसार संरक्षण, निवारा आणि आर्थिक मदत मिळू शकते. तसेच ६० वर्षांवरील ज्येष्ठ नागरिक किंवा आई-वडील आपल्या मुलांकडून मासिक देखभाल खर्चासाठी उपविभागीय अधिकाऱ्यांकडे (Maintenance Tribunal) वकिलाशिवायही अर्ज करू शकतात.",
+        "action_steps": [
+          "संकटात असलेल्या महिला १८१ (महिला हेल्पलाइन) किंवा ११२ वर कधीही कॉल करू शकतात.",
+          "ज्येष्ठ नागरिकांनी एल्डर लाइन १४५६७ वर कॉल करावा किंवा SDM कार्यालयात अर्ज करावा.",
+          "मोफत वकिलासाठी १५१०० (NALSA) वर संपर्क साधा."
+        ]
+      }
+    }
+  },
+  {
+    "id": "right-to-information",
+    "topic": "Right to Information (RTI)",
+    "icon": "📄",
+    "keywords": [
+      "rti", "right to information", "government office delay", "ration card", "pension status",
+      "public information officer", "10 rupees", "bpl free rti",
+      "आरटीआई", "सूचना का अधिकार", "सरकारी जानकारी",
+      "माहितीचा अधिकार", "आरटीआय", "सरकारी माहिती"
+    ],
+    "sample_questions": {
+      "en": "How can I ask a government office for information using RTI?",
+      "hi": "मैं RTI (सूचना का अधिकार) से किसी सरकारी दफ्तर से जानकारी कैसे मांगूं?",
+      "mr": "माहितीच्या अधिकाराखाली (RTI) सरकारी कार्यालयाकडून माहिती कशी मागावी?"
+    },
+    "source": {
+      "title": "Right to Information Act, 2005 – Official RTI Online Portal",
+      "url": "https://rtionline.gov.in/",
+      "helpline": "15100"
+    },
+    "related_service_ids": ["umang", "nalsa"],
+    "content": {
+      "en": {
+        "title": "Right to Information (RTI) – Asking Government Offices",
+        "summary": "Any Indian citizen can ask a government department for official records or application status for just Rs. 10 (free for BPL).",
+        "simple_explanation": "Under the RTI Act, 2005, you do not need to give a reason for asking for information. Simply write your questions on plain paper (in English, Hindi, or the local state language) addressed to the Public Information Officer (PIO) of that office. Usually, the fee is Rs. 10, and Below Poverty Line (BPL) cardholders pay nothing. The office must normally reply within 30 days.",
+        "action_steps": [
+          "Write down clear, simple questions about your record, ration card, pension, or road work.",
+          "Attach a Rs. 10 Postal Order / court fee stamp (or attach a copy of your BPL card for free filing).",
+          "Submit it at the office's Public Information Officer (PIO) desk or online at rtionline.gov.in, and keep the receipt."
+        ]
+      },
+      "hi": {
+        "title": "सूचना का अधिकार (RTI) – सरकारी दफ्तर से जानकारी मांगना",
+        "summary": "कोई भी भारतीय नागरिक मात्र ₹10 शुल्क में (BPL के लिए मुफ्त) सरकारी विभाग से जानकारी मांग सकता है।",
+        "simple_explanation": "RTI कानून 2005 के तहत आपको जानकारी मांगने का कारण बताने की जरूरत नहीं होती। आप सादे कागज पर अपने सवाल (हिंदी, अंग्रेजी या स्थानीय भाषा में) लिखकर उस विभाग के जन सूचना अधिकारी (PIO) को दे सकते हैं। BPL कार्ड धारकों के लिए यह बिल्कुल मुफ्त है। विभाग को सामान्यतः 30 दिनों में जवाब देना होता है।",
+        "action_steps": [
+          "अपने राशन कार्ड, पेंशन या सरकारी काम से जुड़े साफ सवाल एक कागज पर लिखें।",
+          "₹10 का पोस्टल ऑर्डर लगाएं (या मुफ्त आवेदन के लिए BPL कार्ड की कॉपी लगाएं)।",
+          "विभाग के PIO को आवेदन दें या rtionline.gov.in पर ऑनलाइन भेजें और रसीद संभाल कर रखें।"
+        ]
+      },
+      "mr": {
+        "title": "माहितीचा अधिकार (RTI) – सरकारी कार्यालयाकडे माहिती मागणे",
+        "summary": "कोणताही भारतीय नागरिक फक्त ₹१० शुल्कात (BPL साठी मोफत) सरकारी कार्यालयाकडून अधिकृत माहिती मागू शकतो.",
+        "simple_explanation": "माहितीचा अधिकार कायदा २००५ नुसार तुम्हाला माहिती का हवी आहे याचे कारण देण्याची गरज नाही. साध्या कागदावर मराठी, हिंदी किंवा इंग्रजीत प्रश्न लिहून संबंधित जन माहिती अधिकाऱ्याकडे (PIO) अर्ज द्यावा. दारिद्र्यरेषेखालील (BPL) नागरिकांसाठी हा अर्ज पूर्णपणे मोफत आहे. सामान्यतः ३० दिवसांत उत्तर देणे बंधनकारक असते.",
+        "action_steps": [
+          "तुमच्या रेशन कार्ड, पेन्शन किंवा सरकारी कामाबद्दलचे स्पष्ट प्रश्न कागदावर लिहा.",
+          "₹१० चा पोस्टल ऑर्डर किंवा कोर्ट फी तिकीट लावा (किंवा BPL कार्डची प्रत जोडा).",
+          "संबंधित जन माहिती अधिकाऱ्याकडे (PIO) किंवा rtionline.gov.in वर अर्ज दाखल करून पोचपावती घ्या."
+        ]
+      }
+    }
+  },
+  {
+    "id": "lok-adalat-ecourts",
+    "topic": "Lok Adalat & Case Status",
+    "icon": "🤝",
+    "keywords": [
+      "lok adalat", "ecourts", "case status", "settle dispute", "fast court",
+      "traffic challan", "bank loan dispute", "check my court case",
+      "लोक अदालत", "केस स्टेटस", "ई-कोर्ट", "समझौता",
+      "लोकअदालत", "खटल्याची स्थिती", "ई-कोर्ट्स", "तडजोड"
+    ],
+    "sample_questions": {
+      "en": "What is a Lok Adalat and how can I check my court case status?",
+      "hi": "लोक अदालत क्या होती है और मैं अपने कोर्ट केस की स्थिति कैसे देख सकता हूँ?",
+      "mr": "लोकअदालत म्हणजे काय आणि मी माझ्या कोर्ट केसची स्थिती कशी तपासू शकतो?"
+    },
+    "source": {
+      "title": "NALSA Lok Adalat & eCourts Services Portal",
+      "url": "https://services.ecourts.gov.in/",
+      "helpline": "15100"
+    },
+    "related_service_ids": ["ecourts", "nalsa", "pune-dlsa"],
+    "content": {
+      "en": {
+        "title": "Lok Adalat (Fast Settlement) & Checking Case Status",
+        "summary": "Lok Adalat helps settle disputes amicably with zero court fee, and eCourts lets you check your case dates easily.",
+        "simple_explanation": "Lok Adalat ('People's Court') is a peaceful settlement forum organized by Legal Services Authorities. There is no court fee—and if an existing case settles here, previously paid court fees are refunded. Its decision is final and binding like a court decree. To check any court hearing date or order, you can use the official eCourts Services app or website using your CNR number or name.",
+        "action_steps": [
+          "Ask your District Legal Services Authority (DLSA) or call 15100 to refer a pending or pre-litigation dispute to the next National Lok Adalat.",
+          "To check hearing dates, open services.ecourts.gov.in or the eCourts Services app and enter your 16-digit CNR number.",
+          "You can also ask a Tele-Law / DLSA Front Office volunteer to check your case status for you."
+        ]
+      },
+      "hi": {
+        "title": "लोक अदालत और कोर्ट केस की स्थिति (eCourts)",
+        "summary": "लोक अदालत में बिना कोर्ट फीस के आपसी सहमति से विवाद जल्दी सुलझते हैं, और eCourts से केस की तारीख देखी जा सकती है।",
+        "simple_explanation": "लोक अदालत ('जनता की अदालत') कानूनी सेवा प्राधिकरण द्वारा आयोजित समझौता मंच है। इसमें कोई कोर्ट फीस नहीं लगती और पुराने केस की जमा फीस भी वापस मिल जाती है। यहां हुआ समझौता अंतिम होता है। अपने केस की अगली तारीख देखने के लिए आप eCourts वेबसाइट या ऐप पर CNR नंबर डाल सकते हैं।",
+        "action_steps": [
+          "अपने विवाद को अगली लोक अदालत में रखने के लिए DLSA या 15100 पर संपर्क करें।",
+          "केस की तारीख देखने के लिए services.ecourts.gov.in या eCourts ऐप में अपना CNR नंबर डालें।",
+          "यदि चलाना कठिन हो, तो DLSA फ्रंट ऑफिस या CSC केंद्र की मदद लें।"
+        ]
+      },
+      "mr": {
+        "title": "लोकअदालत (तडजोड) आणि खटल्याची स्थिती (eCourts)",
+        "summary": "लोकअदालतीत कोणतीही कोर्ट फी न भरता समजूतीने वाद लवकर मिटतात, आणि eCourts वर खटल्याची तारीख पाहता येते.",
+        "simple_explanation": "लोकअदालत म्हणजे विधी सेवा प्राधिकरणाने आयोजित केलेले तडजोड न्यायालय. येथे कोणतीही कोर्ट फी लागत नाही आणि आधी भरलेली फी देखील परत मिळते. येथे झालेला निर्णय अंतिम आणि बंधनकारक असतो. तुमच्या कोर्ट केसची पुढची तारीख पाहण्यासाठी तुम्ही eCourts वेबसाइट किंवा ॲपवर CNR क्रमांक टाकून तपासू शकता.",
+        "action_steps": [
+          "तुमचा वाद पुढील लोकअदालतीत ठेवण्यासाठी जिल्हा विधी सेवा प्राधिकरणाशी (DLSA) किंवा १५१०० वर संपर्क साधा.",
+          "केसची तारीख पाहण्यासाठी services.ecourts.gov.in वर तुमचा CNR क्रमांक टाका.",
+          "मदत हवी असल्यास DLSA फ्रंट ऑफिस किंवा CSC केंद्रातील कर्मचाऱ्यांना विचारून तपासून घ्या."
+        ]
+      }
+    }
+  }
+]

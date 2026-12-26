@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fir",
+    "term": "FIR (First Information Report)",
+    "category": "Police & Criminal Law",
+    "translations": {
+      "en": {
+        "term": "FIR (First Information Report)",
+        "simple_meaning": "The very first written complaint recorded by the police when a serious crime happens. You have the right to get a free copy.",
+        "example": "If someone steals your phone or threatens you, the police write down your statement as an FIR."
+      },
+      "hi": {
+        "term": "FIR (प्रथम सूचना रिपोर्ट)",
+        "simple_meaning": "किसी गंभीर अपराध की पुलिस द्वारा लिखी जाने वाली पहली सरकारी रिपोर्ट। इसकी एक मुफ्त कॉपी पाना आपका अधिकार है।",
+        "example": "अगर कोई आपका फोन चोरी करे या हमला करे, तो पुलिस आपकी बात लिखकर FIR दर्ज करती है।"
+      },
+      "mr": {
+        "term": "FIR (प्रथम माहिती अहवाल)",
+        "simple_meaning": "गंभीर गुन्हा घडल्यावर पोलिसांनी नोंदवलेली पहिली लेखी तक्रार. याची मोफत प्रत मिळणे हा तुमचा हक्क आहे.",
+        "example": "जर कोणी तुमचा फोन चोरला किंवा मारहाण केली, तर पोलिस तुमचा जबाब लिहून FIR नोंदवतात."
+      }
+    }
+  },
+  {
+    "id": "zero-fir",
+    "term": "Zero FIR",
+    "category": "Police & Criminal Law",
+    "translations": {
+      "en": {
+        "term": "Zero FIR",
+        "simple_meaning": "An FIR you can file at ANY police station, even if the crime happened far away in another city or area.",
+        "example": "If your bag was stolen on a train, you can file a Zero FIR at the nearest station; they will forward it to the right station."
+      },
+      "hi": {
+        "term": "जीरो FIR (Zero FIR)",
+        "simple_meaning": "ऐसी FIR जिसे आप किसी भी पुलिस थाने में दर्ज करा सकते हैं, भले ही घटना किसी दूसरे शहर या इलाके में हुई हो।",
+        "example": "अगर ट्रेन में आपका सामान चोरी हुआ, तो आप किसी भी नजदीकी थाने में जीरो FIR करा सकते हैं।"
+      },
+      "mr": {
+        "term": "झिरो FIR (Zero FIR)",
+        "simple_meaning": "अशी FIR जी तुम्ही कोणत्याही पोलिस ठाण्यात दाखल करू शकता, भलेही घटना दुसऱ्या शहरात किंवा भागात घडली असेल.",
+        "example": "प्रवासात तुमची बॅग चोरीला गेली, तर जवळच्या कोणत्याही पोलिस ठाण्यात झिरो FIR नोंदवता येते."
+      }
+    }
+  },
+  {
+    "id": "legal-aid",
+    "term": "Legal Aid",
+    "category": "Access to Justice",
+    "translations": {
+      "en": {
+        "term": "Legal Aid",
+        "simple_meaning": "Free lawyer and court help given by the government to people who cannot afford legal expenses.",
+        "example": "Women, children, senior citizens in need, workers, and low-income families can get a free NALSA lawyer."
+      },
+      "hi": {
+        "term": "विधिक सहायता (Legal Aid)",
+        "simple_meaning": "सरकार द्वारा गरीब, महिलाओं, बच्चों और जरूरतमंद नागरिकों को बिना पैसे वकील और कोर्ट मदद उपलब्ध कराना।",
+        "example": "अगर आप वकील की फीस नहीं दे सकते, तो NALSA या जिला विधिक सेवा केंद्र से मुफ्त वकील मिलता है।"
+      },
+      "mr": {
+        "term": "कायदेशीर मदत (Legal Aid)",
+        "simple_meaning": "ज्यांना वकिलाचा खर्च परवडत नाही, अशा नागरिकांना सरकारकडून मोफत वकील आणि न्यायालयीन मदत दिली जाते.",
+        "example": "महिला, मुले, कामगार आणि कमी उत्पन्न असलेले नागरिक NALSA मधून मोफत वकील मिळवू शकतात."
+      }
+    }
+  },
+  {
+    "id": "bail",
+    "term": "Bail",
+    "category": "Court Procedures",
+    "translations": {
+      "en": {
+        "term": "Bail",
+        "simple_meaning": "Temporary release of an arrested person while the court case continues, usually on a promise to attend future court dates.",
+        "example": "Instead of waiting inside jail until the trial finishes, a person granted bail stays outside and comes to court when called."
+      },
+      "hi": {
+        "term": "जमानत (Bail)",
+        "simple_meaning": "मुकदमा चलने के दौरान गिरफ्तार व्यक्ति को इस शर्त पर अस्थायी रूप से बाहर छोड़ना कि वह हर तारीख पर कोर्ट आएगा।",
+        "example": "जमानत मिलने पर व्यक्ति को केस खत्म होने तक जेल में नहीं रहना पड़ता, बस कोर्ट की तारीख पर हाजिर होना होता है।"
+      },
+      "mr": {
+        "term": "जामीन (Bail)",
+        "simple_meaning": "खटला सुरू असताना अटक केलेल्या व्यक्तीला कोर्टाच्या तारखांना हजर राहण्याच्या अटीवर तात्पुरती सुटका मिळणे.",
+        "example": "जामीन मिळाल्यावर खटला संपेपर्यंत तुरुंगात राहावे लागत नाही, फक्त कोर्टात वेळेवर हजर राहावे लागते."
+      }
+    }
+  },
+  {
+    "id": "affidavit",
+    "term": "Affidavit",
+    "category": "Documents",
+    "translations": {
+      "en": {
+        "term": "Affidavit",
+        "simple_meaning": "A written statement signed by you in front of a Notary or Magistrate swearing that what you wrote is true.",
+        "example": "Used when applying for a name correction, income proof, or submitting facts to a government office or court."
+      },
+      "hi": {
+        "term": "शपथ पत्र (Affidavit)",
+        "simple_meaning": "एक लिखित कागज जिस पर आप नोटरी या अधिकारी के सामने हस्ताक्षर करके कहते हैं कि लिखी गई बात सच है।",
+        "example": "नाम सुधारने, आय प्रमाण या कोर्ट में कोई बात साबित करने के लिए शपथ पत्र लगता है।"
+      },
+      "mr": {
+        "term": "प्रतिज्ञापत्र (Affidavit)",
+        "simple_meaning": "तुम्ही लिहिलेली माहिती खरी आहे अशी नोटरी किंवा अधिकाऱ्यासमोर सही करून दिलेली लेखी हमी.",
+        "example": "नावात दुरुस्ती करण्यासाठी, उत्पन्नाच्या दाखल्यासाठी किंवा कोर्टात माहिती देण्यासाठी प्रतिज्ञापत्र लागते."
+      }
+    }
+  },
+  {
+    "id": "summons",
+    "term": "Summons",
+    "category": "Court Procedures",
+    "translations": {
+      "en": {
+        "term": "Summons",
+        "simple_meaning": "An official written notice from a court or police officer asking someone to appear on a specific date and time.",
+        "example": "Receiving a summons does not automatically mean you are guilty; it may ask you to appear as a witness or party."
+      },
+      "hi": {
+        "term": "समन (Summons)",
+        "simple_meaning": "कोर्ट या पुलिस का एक आधिकारिक लिखित बुलावा जिसमें किसी तय तारीख और समय पर हाजिर होने को कहा जाता है।",
+        "example": "समन मिलने का मतलब दोषी होना नहीं है; यह गवाह के रूप में या बात सुनने के लिए बुलावा भी हो सकता है।"
+      },
+      "mr": {
+        "term": "समन्स (Summons)",
+        "simple_meaning": "न्यायालय किंवा पोलिसांकडून आलेली अधिकृत लेखी नोटीस, ज्यात ठरलेल्या तारखेला व वेळी हजर राहण्यास सांगितले जाते.",
+        "example": "समन्स आले म्हणजे तुम्ही गुन्हेगार आहात असे नाही; साक्षीदार म्हणून किंवा बाजू मांडण्यासाठीही समन्स येते."
+      }
+    }
+  },
+  {
+    "id": "vakalatnama",
+    "term": "Vakalatnama",
+    "category": "Documents",
+    "translations": {
+      "en": {
+        "term": "Vakalatnama",
+        "simple_meaning": "A signed paper giving permission to a lawyer to speak and fight your case in court on your behalf.",
+        "example": "Before a lawyer represents you in court, you sign a Vakalatnama authorizing them."
+      },
+      "hi": {
+        "term": "वकालतनामा (Vakalatnama)",
+        "simple_meaning": "एक हस्ताक्षरित कागज जिसके द्वारा आप किसी वकील को कोर्ट में आपकी तरफ से केस लड़ने की अनुमति देते हैं।",
+        "example": "कोर्ट में आपका पक्ष रखने से पहले वकील आपसे वकालतनामा पर दस्तखत करवाते हैं।"
+      },
+      "mr": {
+        "term": "वकालतनामा (Vakalatnama)",
+        "simple_meaning": "तुमच्या वतीने कोर्टात बाजू मांडण्याची वकिलाला परवानगी देणारा सही केलेला कागद.",
+        "example": "तुमची केस लढवण्यापूर्वी वकील तुमच्याकडून वकालतनाम्यावर सही घेतात."
+      }
+    }
+  },
+  {
+    "id": "lok-adalat",
+    "term": "Lok Adalat",
+    "category": "Access to Justice",
+    "translations": {
+      "en": {
+        "term": "Lok Adalat",
+        "simple_meaning": "A friendly 'People's Court' where disputes are settled peacefully by agreement, with zero court fee.",
+        "example": "Pending traffic challans, bank disputes, or family money matters can be resolved quickly in a Lok Adalat."
+      },
+      "hi": {
+        "term": "लोक अदालत (Lok Adalat)",
+        "simple_meaning": "एक मित्रवत 'जनता की अदालत' जहाँ बिना कोर्ट फीस के आपसी सहमति से विवाद जल्दी सुलझाए जाते हैं।",
+        "example": "ट्रैफिक चालान, बैंक विवाद या छोटे दीवानी मामले लोक अदालत में जल्दी निपट जाते हैं।"
+      },
+      "mr": {
+        "term": "लोकअदालत (Lok Adalat)",
+        "simple_meaning": "'लोकांचे न्यायालय' जिथे कोणतीही कोर्ट फी न घेता दोन्ही बाजूंच्या संमतीने वाद शांततेने मिटवले जातात.",
+        "example": "थकीत ट्रॅफिक चलन, बँक कर्ज वाद किंवा लहान तंटे लोकअदालतीत लवकर सुटतात."
+      }
+    }
+  },
+  {
+    "id": "cognizable-offence",
+    "term": "Cognizable Offence",
+    "category": "Police & Criminal Law",
+    "translations": {
+      "en": {
+        "term": "Cognizable Offence",
+        "simple_meaning": "A serious crime (like theft, robbery, or severe assault) where the police must write an FIR immediately and can investigate without waiting for court permission.",
+        "example": "For a cognizable offence, police cannot refuse to register an FIR."
+      },
+      "hi": {
+        "term": "संज्ञेय अपराध (Cognizable Offence)",
+        "simple_meaning": "चोरी, लूट या गंभीर मारपीट जैसा बड़ा अपराध जिसमें पुलिस को तुरंत FIR लिखकर जांच शुरू करनी होती है।",
+        "example": "संज्ञेय अपराध होने पर पुलिस FIR दर्ज करने से मना नहीं कर सकती।"
+      },
+      "mr": {
+        "term": "दखलपात्र गुन्हा (Cognizable Offence)",
+        "simple_meaning": "चोरी, दरोडा किंवा गंभीर मारहाण यासारखा मोठा गुन्हा, ज्यात पोलिसांनी तात्काळ FIR नोंदवून तपास सुरू करणे आवश्यक असते.",
+        "example": "दखलपात्र गुन्ह्यात पोलिस FIR नोंदवण्यास नकार देऊ शकत नाहीत."
+      }
+    }
+  },
+  {
+    "id": "rti",
+    "term": "RTI (Right to Information)",
+    "category": "Citizen Rights",
+    "translations": {
+      "en": {
+        "term": "RTI (Right to Information)",
+        "simple_meaning": "Your legal power to ask any government office for official details, records, or status of your application.",
+        "example": "You can file an RTI to ask why your pension, scholarship, or ration card application is delayed."
+      },
+      "hi": {
+        "term": "सूचना का अधिकार (RTI)",
+        "simple_meaning": "किसी भी सरकारी दफ्तर से रिकॉर्ड, खर्च या अपने आवेदन की स्थिति पूछने का आपका कानूनी अधिकार।",
+        "example": "राशन कार्ड या पेंशन में देरी का कारण पूछने के लिए आप RTI डाल सकते हैं।"
+      },
+      "mr": {
+        "term": "माहितीचा अधिकार (RTI)",
+        "simple_meaning": "कोणत्याही सरकारी कार्यालयाकडे अधिकृत कागदपत्रे किंवा तुमच्या अर्जाची स्थिती विचारण्याचा तुमचा कायदेशीर हक्क.",
+        "example": "पेन्शन किंवा रेशन कार्डचे काम का रखडले आहे हे विचारण्यासाठी तुम्ही RTI अर्ज करू शकता."
+      }
+    }
+  }
+]

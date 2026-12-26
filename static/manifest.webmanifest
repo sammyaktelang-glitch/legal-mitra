@@ -1,0 +1,26 @@
+{
+  "name": "Legal Mitra – Legal Aid Assistant",
+  "short_name": "Legal Mitra",
+  "description": "Voice-first, multilingual Indian legal information and free legal aid guide.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f2a4a",
+  "theme_color": "#0f2a4a",
+  "categories": ["education", "government", "utilities"],
+  "icons": [
+    {
+      "src": "/static/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

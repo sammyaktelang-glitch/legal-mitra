@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f2a4a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Legal Mitra" />
+  <title>Legal Mitra – Voice-First Legal Aid Assistant</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="/static/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/static/icons/icon-192.png" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- Language Selection Onboarding Gate -->
+  <section id="language-gate" class="language-gate" aria-label="Choose Your Language">
+    <div class="gate-card">
+      <div class="brand-emblem" aria-hidden="true">⚖️</div>
+      <h1 class="gate-title">Legal Mitra • लीगल मित्र</h1>
+      <p class="gate-subtitle" id="gate-subtitle">
+        Choose Your Language / अपनी भाषा चुनें / तुमची भाषा निवडा (12 Languages)
+      </p>
+      <div id="language-grid" class="language-grid" role="list"></div>
+      <p class="gate-note">
+        Voice-enabled legal information in simple words • Free official legal aid guidance
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Accessible App Shell -->
+  <div id="app-shell" class="app-shell hidden">
+    <header class="top-bar">
+      <div class="top-bar-inner">
+        <div class="brand-group">
+          <span class="brand-icon" aria-hidden="true">⚖️</span>
+          <div>
+            <h1 id="ui-app-title" class="app-title">Legal Mitra</h1>
+            <p id="ui-app-tagline" class="app-tagline">Simple Voice-First Legal Help for Everyone</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <span id="offline-badge" class="status-badge">🟢 Ready</span>
+          <button id="install-app-btn" class="pill-btn install hidden" type="button">
+            📲 Install App
+          </button>
+          <button id="phone-guide-btn" class="pill-btn" type="button">
+            📱 Phone
+          </button>
+          <button id="toggle-read-aloud" class="pill-btn active" type="button" aria-pressed="true">
+            🔊 <span id="ui-read-aloud-label">Auto Read Aloud: ON</span>
+          </button>
+          <button id="open-lang-btn" class="pill-btn secondary" type="button">
+            🌐 <span id="ui-current-lang">English</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Large Icon Navigation Tabs -->
+    <nav class="main-nav" aria-label="Main sections">
+      <button class="nav-tab active" data-tab="ask" type="button">
+        <span class="nav-icon" aria-hidden="true">🎙️</span>
+        <span id="ui-tab-ask">Ask Help</span>
+      </button>
+      <button class="nav-tab" data-tab="laws" type="button">
+        <span class="nav-icon" aria-hidden="true">📚</span>
+        <span id="ui-tab-laws">All Laws</span>
+      </button>
+      <button class="nav-tab" data-tab="terms" type="button">
+        <span class="nav-icon" aria-hidden="true">📖</span>
+        <span id="ui-tab-terms">Simple Words</span>
+      </button>
+      <button class="nav-tab" data-tab="steps" type="button">
+        <span class="nav-icon" aria-hidden="true">🧭</span>
+        <span id="ui-tab-steps">Step Guides</span>
+      </button>
+      <button class="nav-tab" data-tab="aid" type="button">
+        <span class="nav-icon" aria-hidden="true">🏛️</span>
+        <span id="ui-tab-aid">Legal Aid</span>
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <!-- TAB 1: Voice & Text Legal Assistant -->
+      <section id="panel-ask" class="tab-panel active" aria-labelledby="ui-tab-ask">
+        <div class="voice-hero-card">
+          <p id="ui-greeting" class="hero-greeting">
+            Tap the mic and ask your legal question in simple words.
+          </p>
+
+          <button id="mic-btn" class="mic-hero-btn" type="button">
+            <span class="mic-circle" aria-hidden="true">🎙️</span>
+            <span id="mic-btn-label" class="mic-label">Tap to Speak Your Question</span>
+          </button>
+          <p id="voice-status" class="voice-status" role="status" aria-live="polite"></p>
+
+          <form id="ask-form" class="ask-form">
+            <label for="question-input" class="sr-only">Ask your legal question</label>
+            <input
+              id="question-input"
+              class="large-input"
+              type="text"
+              autocomplete="off"
+              placeholder="Or type your question here (e.g., What is free legal aid?)"
+            />
+            <button id="ask-submit-btn" class="primary-action-btn" type="submit">
+              <span id="ui-ask-button">Get Simple Answer</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Answer Card -->
+        <div id="answer-container" class="answer-container hidden" aria-live="polite"></div>
+
+        <!-- Quick-Tap Topics -->
+        <section class="section-block">
+          <h2 id="ui-quick-topics" class="section-heading">
+            Common Legal Questions (Tap to Listen & Read)
+          </h2>
+          <div id="topics-grid" class="topics-grid"></div>
+        </section>
+      </section>
+
+      <!-- TAB 2: Citizen's A-Z Law Dictionary -->
+      <section id="panel-laws" class="tab-panel" aria-labelledby="ui-tab-laws">
+        <h2 id="ui-laws-title" class="section-heading">
+          Citizen's A–Z Law Dictionary (All Key Indian Laws)
+        </h2>
+        <div class="search-row">
+          <input
+            id="laws-search"
+            class="large-input"
+            type="search"
+            placeholder="Search any law by name, topic, or right (e.g., Consumer, Wages, RTI, RERA, Cyber)..."
+          />
+        </div>
+        <div id="laws-alpha-bar" class="alpha-bar" role="group" aria-label="Filter laws alphabetically"></div>
+        <div id="laws-grid" class="cards-grid"></div>
+      </section>
+
+      <!-- TAB 3: Simple Legal Words & Jargon Simplifier -->
+      <section id="panel-terms" class="tab-panel" aria-labelledby="ui-tab-terms">
+        <div class="card-panel">
+          <h2 id="ui-jargon-title" class="section-heading">Simplify Legal Words</h2>
+          <form id="jargon-form" class="ask-form">
+            <label for="jargon-input" class="sr-only">Enter legal text or term</label>
+            <textarea
+              id="jargon-input"
+              class="large-textarea"
+              rows="3"
+              placeholder="Paste a legal sentence or word (e.g., FIR, Bail, Affidavit, Vakalatnama)..."
+            ></textarea>
+            <button id="jargon-submit-btn" class="primary-action-btn" type="submit">
+              <span id="ui-jargon-button">Explain Simply</span>
+            </button>
+          </form>
+          <div id="jargon-result" class="jargon-result hidden"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="search-row">
+            <input
+              id="glossary-search"
+              class="large-input"
+              type="search"
+              placeholder="Search legal word (FIR, Bail, RTI, Lok Adalat...)"
+            />
+          </div>
+          <div id="glossary-grid" class="cards-grid"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Step-by-Step Procedure Guides -->
+      <section id="panel-steps" class="tab-panel" aria-labelledby="ui-tab-steps">
+        <h2 id="ui-steps-title" class="section-heading">Step-by-Step Legal Procedures</h2>
+        <div id="procedures-list" class="procedures-list"></div>
+      </section>
+
+      <!-- TAB 4: Official Legal Aid Services Directory -->
+      <section id="panel-aid" class="tab-panel" aria-labelledby="ui-tab-aid">
+        <h2 id="ui-aid-title" class="section-heading">
+          Official Government Legal Aid & Helplines
+        </h2>
+        <div class="search-row">
+          <input
+            id="aid-search"
+            class="large-input"
+            type="search"
+            placeholder="Search NALSA, Tele-Law, eCourts, 1915, 1930, Pune..."
+          />
+        </div>
+        <div id="aid-grid" class="cards-grid"></div>
+      </section>
+    </main>
+
+    <!-- Persistent Legal Information Disclaimer -->
+    <footer class="disclaimer-bar" role="contentinfo">
+      <p id="ui-disclaimer">
+        ⚠️ Safety Note: This app gives general legal information from official Indian sources. It is not a substitute for advice from a qualified lawyer.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Mobile Phone Install & Wi-Fi Access Modal -->
+  <div id="phone-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="phone-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="phone-modal-title" class="section-heading" style="margin:0">📱 Open & Install on Mobile Phone</h2>
+        <button id="close-phone-modal" class="modal-close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+      <p>Connect your phone to the <strong>same Wi-Fi</strong> as this computer and open:</p>
+      <div id="phone-lan-url" class="lan-url-box">Loading LAN URL...</div>
+      <ol class="steps-ol">
+        <li><strong>Android (Chrome):</strong> Open the URL above, tap the menu (⋮) → <strong>"Install app"</strong> or <strong>"Add to Home screen"</strong>.</li>
+        <li><strong>iPhone (Safari):</strong> Tap <strong>Share</strong> → <strong>"Add to Home Screen"</strong>.</li>
+        <li><strong>Offline Ready:</strong> Once opened once, all 9 legal guides, glossary, step guides, and helplines work on your phone even without internet.</li>
+        <li><strong>Phone Mic Note:</strong> Browsers allow microphone &amp; PWA install on <code>https://</code> or <code>localhost</code>. On Android over Wi-Fi <code>http://</code>, either run an HTTPS tunnel (like Cloudflare Tunnel) or enable <code>chrome://flags/#unsafely-treat-insecure-origin-as-secure</code> with the URL above.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="/static/offline_engine.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

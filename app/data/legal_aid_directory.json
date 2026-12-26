@@ -1,0 +1,200 @@
+[
+  {
+    "id": "nalsa",
+    "name": "NALSA (National Legal Services Authority)",
+    "category": "Free Legal Aid",
+    "helpline": "15100",
+    "url": "https://nalsa.gov.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "Free lawyers, legal advice, and Lok Adalat settlement for eligible citizens across India.",
+        "when_to_contact": "When you need a free lawyer, legal advice, or help with court fees."
+      },
+      "hi": {
+        "description": "पूरे भारत में पात्र नागरिकों को मुफ्त वकील, कानूनी सलाह और लोक अदालत की सुविधा।",
+        "when_to_contact": "जब आपको मुफ्त वकील, कानूनी सलाह या कोर्ट फीस में मदद चाहिए।"
+      },
+      "mr": {
+        "description": "संपूर्ण भारतात पात्र नागरिकांना मोफत वकील, कायदेशीर सल्ला आणि लोकअदालत सेवा.",
+        "when_to_contact": "जेव्हा तुम्हाला मोफत वकील, कायदेशीर सल्ला किंवा कोर्ट फीमध्ये मदत हवी असेल."
+      }
+    }
+  },
+  {
+    "id": "tele-law",
+    "name": "Tele-Law (Department of Justice & CSC)",
+    "category": "Video / Phone Legal Advice",
+    "helpline": "14454 / CSC",
+    "url": "https://www.tele-law.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "Connects citizens with experienced panel lawyers via video or phone at your nearest Common Service Centre (CSC).",
+        "when_to_contact": "When you want early legal advice in simple local language before going to court."
+      },
+      "hi": {
+        "description": "नजदीकी जन सेवा केंद्र (CSC) से वीडियो या फोन पर अनुभवी वकीलों से सीधी कानूनी सलाह।",
+        "when_to_contact": "जब आप कोर्ट जाने से पहले अपनी भाषा में शुरुआती कानूनी सलाह चाहते हैं।"
+      },
+      "mr": {
+        "description": "जवळच्या महा-ई-सेवा / CSC केंद्रातून व्हिडिओ किंवा फोनद्वारे वकिलांचा थेट सल्ला.",
+        "when_to_contact": "जेव्हा तुम्हाला कोर्टात जाण्यापूर्वी मराठीत प्राथमिक कायदेशीर सल्ला हवा असेल."
+      }
+    }
+  },
+  {
+    "id": "pune-dlsa",
+    "name": "Maharashtra SLSA & Pune DLSA (District Court Legal Aid)",
+    "category": "Local Legal Services Authority",
+    "helpline": "15100 / 020-25533114",
+    "url": "https://legalservices.maharashtra.gov.in/",
+    "is_toll_free": false,
+    "translations": {
+      "en": {
+        "description": "District Legal Services Authority (DLSA) desk inside Shivajinagar District Court, Pune, and across every Maharashtra district.",
+        "when_to_contact": "When visiting a District or Taluka court in person for a free lawyer or Lok Adalat referral."
+      },
+      "hi": {
+        "description": "महाराष्ट्र राज्य विधिक सेवा प्राधिकरण और पुणे जिला न्यायालय (शिवाजीनगर) स्थित कानूनी सहायता केंद्र।",
+        "when_to_contact": "जब आप जिला या तालुका कोर्ट में जाकर मुफ्त वकील या लोक अदालत के लिए आवेदन करना चाहते हैं।"
+      },
+      "mr": {
+        "description": "महाराष्ट्र राज्य विधी सेवा प्राधिकरण आणि पुणे जिल्हा न्यायालय (शिवाजीनगर) येथील कायदेशीर मदत केंद्र.",
+        "when_to_contact": "जिल्हा किंवा तालुका न्यायालयात प्रत्यक्ष जाऊन मोफत वकील किंवा लोकअदालतीसाठी मदत हवी असल्यास."
+      }
+    }
+  },
+  {
+    "id": "ecourts",
+    "name": "eCourts Services",
+    "category": "Court Case Tracking",
+    "helpline": "Online Portal & App",
+    "url": "https://services.ecourts.gov.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "Official portal to check your court case status, next hearing date, and court orders using your CNR number.",
+        "when_to_contact": "When you already have a court case and want to check the next hearing date."
+      },
+      "hi": {
+        "description": "CNR नंबर डालकर अपने कोर्ट केस की स्थिति, अगली तारीख और आदेश देखने का सरकारी पोर्टल।",
+        "when_to_contact": "जब आपका कोई कोर्ट केस चल रहा हो और अगली तारीख देखनी हो।"
+      },
+      "mr": {
+        "description": "CNR क्रमांक टाकून तुमच्या कोर्ट खटल्याची स्थिती, पुढची तारीख आणि आदेश पाहण्याचे अधिकृत पोर्टल.",
+        "when_to_contact": "तुमचा खटला कोर्टात चालू असेल आणि पुढची तारीख तपासायची असेल तेव्हा."
+      }
+    }
+  },
+  {
+    "id": "umang",
+    "name": "UMANG (Unified Mobile Application for New-age Governance)",
+    "category": "Government Services",
+    "helpline": "1800-11-5246",
+    "url": "https://web.umang.gov.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "Single government platform accessing eCourts, NALSA, consumer services, ration, pension, and citizen portals.",
+        "when_to_contact": "When you want multiple central and state citizen services in one official place."
+      },
+      "hi": {
+        "description": "एक ही सरकारी ऐप/पोर्टल जहाँ eCourts, NALSA, राशन, पेंशन और उपभोक्ता सेवाएं उपलब्ध हैं।",
+        "when_to_contact": "जब आपको कई सरकारी और कानूनी सेवाएं एक ही जगह चाहिए हों।"
+      },
+      "mr": {
+        "description": "एकच सरकारी पोर्टल जिथे eCourts, NALSA, रेशन, पेन्शन आणि ग्राहक सेवा एकत्र मिळतात.",
+        "when_to_contact": "एकाच ठिकाणी विविध सरकारी आणि कायदेशीर सेवा वापरण्यासाठी."
+      }
+    }
+  },
+  {
+    "id": "consumer-helpline",
+    "name": "National Consumer Helpline (NCH)",
+    "category": "Consumer Protection",
+    "helpline": "1915",
+    "url": "https://consumerhelpline.gov.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "Free guidance and mediation for defective goods, overcharging above MRP, fake warranties, and poor services.",
+        "when_to_contact": "When a shopkeeper or online company cheats you or refuses a fair refund."
+      },
+      "hi": {
+        "description": "खराब सामान, MRP से ज्यादा वसूली या गलत सेवा के खिलाफ मुफ्त शिकायत और समाधान केंद्र।",
+        "when_to_contact": "जब दुकानदार या ऑनलाइन कंपनी ठगी करे या पैसे वापस न करे।"
+      },
+      "mr": {
+        "description": "खराब वस्तू, MRP पेक्षा जादा दर किंवा फसव्या सेवेविरुद्ध मोफत तक्रार व निवारण केंद्र.",
+        "when_to_contact": "दुकानदार किंवा ऑनलाइन कंपनीने फसवणूक केल्यास किंवा पैसे परत न दिल्यास."
+      }
+    }
+  },
+  {
+    "id": "cyber-1930",
+    "name": "National Cyber Crime Helpline",
+    "category": "Cyber & UPI Fraud",
+    "helpline": "1930",
+    "url": "https://cybercrime.gov.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "24x7 emergency helpline to freeze money lost in UPI, OTP, bank, or online scams.",
+        "when_to_contact": "Immediately after any online financial fraud or cyber harassment."
+      },
+      "hi": {
+        "description": "UPI, OTP या बैंक ठगी में कटे पैसे तुरंत रोकने के लिए 24 घंटे चलने वाली आपातकालीन हेल्पलाइन।",
+        "when_to_contact": "ऑनलाइन पैसे कटते ही तुरंत कॉल करें।"
+      },
+      "mr": {
+        "description": "UPI, OTP किंवा बँक फसवणुकीत गेलेले पैसे तात्काळ थांबवण्यासाठी २४ तास सुरू असलेली हेल्पलाइन.",
+        "when_to_contact": "ऑनलाईन आर्थिक फसवणूक होताच ताबडतोब कॉल करा."
+      }
+    }
+  },
+  {
+    "id": "women-181",
+    "name": "Women Helpline & Emergency Support",
+    "category": "Women & Family Protection",
+    "helpline": "181",
+    "url": "https://wcd.nic.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "24x7 toll-free support, shelter, police link, and legal aid referral for women facing violence or harassment.",
+        "when_to_contact": "Whenever a woman needs urgent protection, shelter, or legal guidance."
+      },
+      "hi": {
+        "description": "हिंसा या उत्पीड़न से पीड़ित महिलाओं के लिए 24 घंटे मुफ्त सहायता, आश्रय और कानूनी मदद।",
+        "when_to_contact": "जब किसी महिला को तुरंत सुरक्षा, सलाह या कानूनी मदद चाहिए।"
+      },
+      "mr": {
+        "description": "हिंसाचार किंवा छळ सहन करणाऱ्या महिलांसाठी २४ तास मोफत मदत, निवारा आणि कायदेशीर सहाय्य.",
+        "when_to_contact": "महिलेला तात्काळ संरक्षण, समुपदेशन किंवा कायदेशीर मदत हवी असल्यास."
+      }
+    }
+  },
+  {
+    "id": "emergency-112",
+    "name": "ERSS Emergency Police / Ambulance",
+    "category": "Emergency",
+    "helpline": "112",
+    "url": "https://112.gov.in/",
+    "is_toll_free": true,
+    "translations": {
+      "en": {
+        "description": "Single India-wide emergency number for police, fire, and ambulance assistance.",
+        "when_to_contact": "In any immediate danger, crime in progress, or medical emergency."
+      },
+      "hi": {
+        "description": "पुलिस, फायर और एम्बुलेंस मदद के लिए पूरे भारत का एकल आपातकालीन नंबर।",
+        "when_to_contact": "किसी भी तत्काल खतरे, अपराध या मेडिकल इमरजेंसी में।"
+      },
+      "mr": {
+        "description": "पोलिस, अग्निशमन आणि रुग्णवाहिकेच्या मदतीसाठी संपूर्ण भारतातील एकच आपत्कालीन क्रमांक.",
+        "when_to_contact": "कोणत्याही तात्काळ धोक्याच्या वेळी किंवा आपत्कालीन परिस्थितीत."
+      }
+    }
+  }
+]
