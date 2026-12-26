@@ -117,6 +117,8 @@ def test_homepage_and_tts_endpoint(monkeypatch) -> None:
     assert home.status_code == 200
     assert "Legal Mitra" in home.text
     assert 'rel="manifest"' in home.text
+    assert "gate-logo" in home.text
+    assert "header-logo" in home.text
 
     monkeypatch.setattr("app.main.synthesize_speech_mp3", lambda text, lang: b"ID3MOCKMP3")
     tts = client.post("/api/tts", json={"text": "Hello citizen", "lang": "en"})

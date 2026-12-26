@@ -1,6 +1,6 @@
 /* NyayaSetu Offline-First Service Worker */
 
-const CACHE_NAME = "legal-mitra-pwa-v2";
+const CACHE_NAME = "legal-mitra-pwa-v3";
 const PRECACHE_URLS = [
   "/",
   "/manifest.webmanifest",
